@@ -1,0 +1,1213 @@
+2025-07-26 10:44:52 INFO     log save at : log/last-fm/KGCPRec_1.log
+2025-07-26 10:44:52 INFO     model save at: save/KGCPRec-last-fm-2025-07-26_10-44-52.pth
+2025-07-26 10:44:57 INFO     [1] Model Hyper-Parameter ---------------------
+2025-07-26 10:44:57 INFO     model: KGCPRec
+2025-07-26 10:44:57 INFO     model_type: KNOWLEDGE
+2025-07-26 10:44:57 INFO     insert_ratio: 0.4
+2025-07-26 10:44:57 INFO     substitute_ratio: 0.6
+2025-07-26 10:44:57 INFO     scl_readout: cat
+2025-07-26 10:44:57 INFO     use_linear: True
+2025-07-26 10:44:57 INFO     lamda_seq: 0.1
+2025-07-26 10:44:57 INFO     seq_temp: 1.0
+2025-07-26 10:44:57 INFO     k_hop: 1
+2025-07-26 10:44:57 INFO     beta: 0.6
+2025-07-26 10:44:57 INFO     graph_noise: 0.1
+2025-07-26 10:44:57 INFO     gnn_layers: 2
+2025-07-26 10:44:57 INFO     window_size: 2
+2025-07-26 10:44:57 INFO     gcl_readout: mean
+2025-07-26 10:44:57 INFO     normalize: True
+2025-07-26 10:44:57 INFO     lamda_graph: 0.1
+2025-07-26 10:44:57 INFO     graph_temp: 0.2
+2025-07-26 10:44:57 INFO     p: 0.6
+2025-07-26 10:44:57 INFO     attn_bias: 1.0
+2025-07-26 10:44:57 INFO     use_pos_emb: True
+2025-07-26 10:44:57 INFO     hidden_act: gelu
+2025-07-26 10:44:57 INFO     embed_size: 64
+2025-07-26 10:44:57 INFO     ffn_hidden: 256
+2025-07-26 10:44:57 INFO     num_blocks: 2
+2025-07-26 10:44:57 INFO     num_heads: 2
+2025-07-26 10:44:57 INFO     hidden_dropout: 0.5
+2025-07-26 10:44:57 INFO     attn_dropout: 0.5
+2025-07-26 10:44:57 INFO     layer_norm_eps: 1e-12
+2025-07-26 10:44:57 INFO     initializer_range: 0.02
+2025-07-26 10:44:57 INFO     loss_type: CUSTOM
+2025-07-26 10:44:57 INFO     [2] Experiment Hyper-Parameter ----------------
+2025-07-26 10:44:57 INFO     [2-1] data hyper-parameter --------------------
+2025-07-26 10:44:57 INFO     dataset: last-fm
+2025-07-26 10:44:57 INFO     item_id_pad: 0
+2025-07-26 10:44:57 INFO     data_aug: False
+2025-07-26 10:44:57 INFO     seq_filter_len: 0
+2025-07-26 10:44:57 INFO     if_filter_target: False
+2025-07-26 10:44:57 INFO     max_len: 50
+2025-07-26 10:44:57 INFO     noise_ratio: 0.5
+2025-07-26 10:44:57 INFO     [2-2] pretraining hyper-parameter -------------
+2025-07-26 10:44:57 INFO     do_pretraining: False
+2025-07-26 10:44:57 INFO     pretraining_task: MISP
+2025-07-26 10:44:57 INFO     pretraining_epoch: 10
+2025-07-26 10:44:57 INFO     pretraining_batch: 512
+2025-07-26 10:44:57 INFO     pretraining_lr: 0.001
+2025-07-26 10:44:57 INFO     pretraining_l2: 0.0
+2025-07-26 10:44:57 INFO     [2-3] training hyper-parameter ----------------
+2025-07-26 10:44:57 INFO     epoch_num: 500
+2025-07-26 10:44:57 INFO     train_batch: 256
+2025-07-26 10:44:57 INFO     learning_rate: 0.001
+2025-07-26 10:44:57 INFO     l2: 0.0
+2025-07-26 10:44:57 INFO     patience: 40
+2025-07-26 10:44:57 INFO     device: cuda:0
+2025-07-26 10:44:57 INFO     num_worker: 0
+2025-07-26 10:44:57 INFO     seed: 2024
+2025-07-26 10:44:57 INFO     [2-4] evaluation hyper-parameter --------------
+2025-07-26 10:44:57 INFO     split_type: valid_and_test
+2025-07-26 10:44:57 INFO     split_mode: LS
+2025-07-26 10:44:57 INFO     eval_mode: full
+2025-07-26 10:44:57 INFO     metric: ['hit', 'ndcg']
+2025-07-26 10:44:57 INFO     k: [5, 10, 20, 50]
+2025-07-26 10:44:57 INFO     valid_metric: ndcg@20
+2025-07-26 10:44:57 INFO     eval_batch: 512
+2025-07-26 10:44:57 INFO     mask_history: False
+2025-07-26 10:44:57 INFO     test_device: cuda:0
+2025-07-26 10:44:57 INFO     [2-5] save hyper-parameter --------------------
+2025-07-26 10:44:57 INFO     log_save: log
+2025-07-26 10:44:57 INFO     save: save
+2025-07-26 10:44:57 INFO     model_saved: None
+2025-07-26 10:44:57 INFO     [3] Data Statistic ----------------------------
+2025-07-26 10:44:57 INFO     dataset: last-fm
+2025-07-26 10:44:57 INFO     user number: 17690
+2025-07-26 10:44:57 INFO     item number: 48122
+2025-07-26 10:44:57 INFO     average seq length: 22.9323
+2025-07-26 10:44:57 INFO     density: 0.0005 sparsity: 0.9995
+2025-07-26 10:44:57 INFO     data without augmentation:
+2025-07-26 10:44:57 INFO     train samples: 19198	eval samples: 19242	test samples: 17690
+2025-07-26 10:44:57 INFO     [1] Model Architecture ------------------------
+2025-07-26 10:44:57 INFO     total parameters: 3295105
+2025-07-26 10:44:57 INFO     KGCPRec(
+  (cross_entropy): CrossEntropyLoss()
+  (item_embeddings): Embedding(48123, 64, padding_idx=0)
+  (position_embeddings): Embedding(50, 64)
+  (item_encoder): Encoder(
+    (layer): ModuleList(
+      (0-1): 2 x Layer(
+        (attention): SelfAttention(
+          (query): Linear(in_features=64, out_features=256, bias=True)
+          (key): Linear(in_features=64, out_features=256, bias=True)
+          (value): Linear(in_features=64, out_features=256, bias=True)
+          (attn_dropout): Dropout(p=0.5, inplace=False)
+          (dense): Linear(in_features=256, out_features=64, bias=True)
+          (LayerNorm): LayerNorm()
+          (out_dropout): Dropout(p=0.5, inplace=False)
+        )
+        (intermediate): Intermediate(
+          (dense_1): Linear(in_features=64, out_features=256, bias=True)
+          (dense_2): Linear(in_features=256, out_features=64, bias=True)
+          (LayerNorm): LayerNorm()
+          (dropout): Dropout(p=0.5, inplace=False)
+        )
+      )
+    )
+  )
+  (linear): Linear(in_features=64, out_features=64, bias=True)
+  (mlp): Sequential(
+    (0): Linear(in_features=128, out_features=64, bias=True)
+    (1): Sigmoid()
+    (2): Linear(in_features=64, out_features=1, bias=True)
+  )
+  (LayerNorm): LayerNorm()
+  (dropout): Dropout(p=0.5, inplace=False)
+  (gnn_encoder): GraphConv(in=1, out=1, normalization=none, activation=None)
+  (nce_loss): InfoNCELoss(
+    (criterion): CrossEntropyLoss()
+  )
+  (criterion): CrossEntropyLoss()
+)
+2025-07-26 10:44:57 INFO     Start training...
+2025-07-26 10:45:07 INFO     ----------------------------------------------------Epoch 1----------------------------------------------------
+2025-07-26 10:45:07 INFO     Memory Usage: Total: 31.84 GB	Used: 26.79 GB	Free: 5.06 GB
+2025-07-26 10:45:07 INFO     Training Time :[10.1 s]	Training Loss = 16.9706
+2025-07-26 10:45:08 INFO     Evaluation Time:[0.6 s]	  Eval Loss   = **
+2025-07-26 10:45:08 INFO     hit@5:0.0395	hit@10:0.0521	hit@20:0.0675	hit@50:0.0927	ndcg@5:0.0216	ndcg@10:0.0257	ndcg@20:0.0296	ndcg@50:0.0345	
+2025-07-26 10:45:18 INFO     ----------------------------------------------------Epoch 2----------------------------------------------------
+2025-07-26 10:45:18 INFO     Memory Usage: Total: 31.84 GB	Used: 26.79 GB	Free: 5.06 GB
+2025-07-26 10:45:18 INFO     Training Time :[10.3 s]	Training Loss = 16.6630
+2025-07-26 10:45:19 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:45:19 INFO     hit@5:0.0426	hit@10:0.0614	hit@20:0.0829	hit@50:0.1208	ndcg@5:0.0250	ndcg@10:0.0311	ndcg@20:0.0365	ndcg@50:0.0440	
+2025-07-26 10:45:28 INFO     ----------------------------------------------------Epoch 3----------------------------------------------------
+2025-07-26 10:45:28 INFO     Memory Usage: Total: 31.84 GB	Used: 26.79 GB	Free: 5.06 GB
+2025-07-26 10:45:28 INFO     Training Time :[9.6 s]	Training Loss = 16.4448
+2025-07-26 10:45:29 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:45:29 INFO     hit@5:0.0479	hit@10:0.0714	hit@20:0.1013	hit@50:0.1535	ndcg@5:0.0294	ndcg@10:0.0369	ndcg@20:0.0444	ndcg@50:0.0547	
+2025-07-26 10:45:38 INFO     ----------------------------------------------------Epoch 4----------------------------------------------------
+2025-07-26 10:45:38 INFO     Memory Usage: Total: 31.84 GB	Used: 26.79 GB	Free: 5.06 GB
+2025-07-26 10:45:38 INFO     Training Time :[9.5 s]	Training Loss = 16.5008
+2025-07-26 10:45:39 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:45:39 INFO     hit@5:0.0651	hit@10:0.1002	hit@20:0.1437	hit@50:0.2110	ndcg@5:0.0399	ndcg@10:0.0512	ndcg@20:0.0622	ndcg@50:0.0755	
+2025-07-26 10:45:48 INFO     ----------------------------------------------------Epoch 5----------------------------------------------------
+2025-07-26 10:45:48 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:45:48 INFO     Training Time :[8.9 s]	Training Loss = 15.8666
+2025-07-26 10:45:48 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:45:48 INFO     hit@5:0.0817	hit@10:0.1220	hit@20:0.1717	hit@50:0.2418	ndcg@5:0.0497	ndcg@10:0.0627	ndcg@20:0.0752	ndcg@50:0.0892	
+2025-07-26 10:45:57 INFO     ----------------------------------------------------Epoch 6----------------------------------------------------
+2025-07-26 10:45:57 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:45:57 INFO     Training Time :[9.1 s]	Training Loss = 15.7005
+2025-07-26 10:45:57 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:45:57 INFO     hit@5:0.0999	hit@10:0.1468	hit@20:0.2018	hit@50:0.2777	ndcg@5:0.0610	ndcg@10:0.0761	ndcg@20:0.0900	ndcg@50:0.1052	
+2025-07-26 10:46:07 INFO     ----------------------------------------------------Epoch 7----------------------------------------------------
+2025-07-26 10:46:07 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:46:07 INFO     Training Time :[9.0 s]	Training Loss = 14.9156
+2025-07-26 10:46:07 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:46:07 INFO     hit@5:0.1191	hit@10:0.1722	hit@20:0.2310	hit@50:0.3043	ndcg@5:0.0716	ndcg@10:0.0888	ndcg@20:0.1037	ndcg@50:0.1183	
+2025-07-26 10:46:16 INFO     ----------------------------------------------------Epoch 8----------------------------------------------------
+2025-07-26 10:46:16 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:46:16 INFO     Training Time :[9.3 s]	Training Loss = 14.1582
+2025-07-26 10:46:17 INFO     Evaluation Time:[0.3 s]	  Eval Loss   = **
+2025-07-26 10:46:17 INFO     hit@5:0.1390	hit@10:0.1977	hit@20:0.2530	hit@50:0.3268	ndcg@5:0.0826	ndcg@10:0.1016	ndcg@20:0.1156	ndcg@50:0.1303	
+2025-07-26 10:46:26 INFO     ----------------------------------------------------Epoch 9----------------------------------------------------
+2025-07-26 10:46:26 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:46:26 INFO     Training Time :[9.2 s]	Training Loss = 13.9514
+2025-07-26 10:46:26 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:46:26 INFO     hit@5:0.1598	hit@10:0.2219	hit@20:0.2776	hit@50:0.3474	ndcg@5:0.0950	ndcg@10:0.1151	ndcg@20:0.1292	ndcg@50:0.1431	
+2025-07-26 10:46:35 INFO     ----------------------------------------------------Epoch 10----------------------------------------------------
+2025-07-26 10:46:35 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:46:35 INFO     Training Time :[9.2 s]	Training Loss = 13.5886
+2025-07-26 10:46:36 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:46:36 INFO     hit@5:0.1718	hit@10:0.2384	hit@20:0.2939	hit@50:0.3635	ndcg@5:0.1012	ndcg@10:0.1228	ndcg@20:0.1369	ndcg@50:0.1508	
+2025-07-26 10:46:45 INFO     ----------------------------------------------------Epoch 11----------------------------------------------------
+2025-07-26 10:46:45 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:46:45 INFO     Training Time :[9.0 s]	Training Loss = 12.9251
+2025-07-26 10:46:45 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:46:45 INFO     hit@5:0.1862	hit@10:0.2537	hit@20:0.3102	hit@50:0.3772	ndcg@5:0.1090	ndcg@10:0.1310	ndcg@20:0.1453	ndcg@50:0.1588	
+2025-07-26 10:46:55 INFO     ----------------------------------------------------Epoch 12----------------------------------------------------
+2025-07-26 10:46:55 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:46:55 INFO     Training Time :[9.2 s]	Training Loss = 12.7438
+2025-07-26 10:46:55 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:46:55 INFO     hit@5:0.2010	hit@10:0.2697	hit@20:0.3256	hit@50:0.3911	ndcg@5:0.1162	ndcg@10:0.1386	ndcg@20:0.1528	ndcg@50:0.1659	
+2025-07-26 10:47:04 INFO     ----------------------------------------------------Epoch 13----------------------------------------------------
+2025-07-26 10:47:04 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:47:04 INFO     Training Time :[9.0 s]	Training Loss = 12.3423
+2025-07-26 10:47:04 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:47:04 INFO     hit@5:0.2120	hit@10:0.2813	hit@20:0.3370	hit@50:0.4013	ndcg@5:0.1218	ndcg@10:0.1445	ndcg@20:0.1586	ndcg@50:0.1715	
+2025-07-26 10:47:13 INFO     ----------------------------------------------------Epoch 14----------------------------------------------------
+2025-07-26 10:47:13 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:47:13 INFO     Training Time :[8.8 s]	Training Loss = 12.5068
+2025-07-26 10:47:14 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:47:14 INFO     hit@5:0.2191	hit@10:0.2901	hit@20:0.3460	hit@50:0.4077	ndcg@5:0.1245	ndcg@10:0.1478	ndcg@20:0.1619	ndcg@50:0.1742	
+2025-07-26 10:47:23 INFO     ----------------------------------------------------Epoch 15----------------------------------------------------
+2025-07-26 10:47:23 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:47:23 INFO     Training Time :[9.1 s]	Training Loss = 12.8921
+2025-07-26 10:47:23 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:47:23 INFO     hit@5:0.2319	hit@10:0.2997	hit@20:0.3555	hit@50:0.4159	ndcg@5:0.1307	ndcg@10:0.1529	ndcg@20:0.1670	ndcg@50:0.1791	
+2025-07-26 10:47:32 INFO     ----------------------------------------------------Epoch 16----------------------------------------------------
+2025-07-26 10:47:32 INFO     Memory Usage: Total: 31.84 GB	Used: 30.54 GB	Free: 1.3 GB
+2025-07-26 10:47:32 INFO     Training Time :[9.3 s]	Training Loss = 12.1848
+2025-07-26 10:47:33 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:47:33 INFO     hit@5:0.2360	hit@10:0.3041	hit@20:0.3592	hit@50:0.4210	ndcg@5:0.1320	ndcg@10:0.1542	ndcg@20:0.1682	ndcg@50:0.1806	
+2025-07-26 10:47:41 INFO     ----------------------------------------------------Epoch 17----------------------------------------------------
+2025-07-26 10:47:41 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:47:41 INFO     Training Time :[8.6 s]	Training Loss = 11.9220
+2025-07-26 10:47:42 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:47:42 INFO     hit@5:0.2419	hit@10:0.3099	hit@20:0.3651	hit@50:0.4260	ndcg@5:0.1340	ndcg@10:0.1562	ndcg@20:0.1702	ndcg@50:0.1824	
+2025-07-26 10:47:51 INFO     ----------------------------------------------------Epoch 18----------------------------------------------------
+2025-07-26 10:47:51 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:47:51 INFO     Training Time :[8.9 s]	Training Loss = 12.3060
+2025-07-26 10:47:51 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:47:51 INFO     hit@5:0.2478	hit@10:0.3171	hit@20:0.3719	hit@50:0.4319	ndcg@5:0.1368	ndcg@10:0.1594	ndcg@20:0.1733	ndcg@50:0.1853	
+2025-07-26 10:48:00 INFO     ----------------------------------------------------Epoch 19----------------------------------------------------
+2025-07-26 10:48:00 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:48:00 INFO     Training Time :[9.0 s]	Training Loss = 14.1441
+2025-07-26 10:48:00 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:48:00 INFO     hit@5:0.2497	hit@10:0.3217	hit@20:0.3761	hit@50:0.4371	ndcg@5:0.1375	ndcg@10:0.1611	ndcg@20:0.1748	ndcg@50:0.1870	
+2025-07-26 10:48:10 INFO     ----------------------------------------------------Epoch 20----------------------------------------------------
+2025-07-26 10:48:10 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:48:10 INFO     Training Time :[9.1 s]	Training Loss = 13.2558
+2025-07-26 10:48:10 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:48:10 INFO     hit@5:0.2527	hit@10:0.3247	hit@20:0.3780	hit@50:0.4406	ndcg@5:0.1388	ndcg@10:0.1623	ndcg@20:0.1758	ndcg@50:0.1883	
+2025-07-26 10:48:19 INFO     ----------------------------------------------------Epoch 21----------------------------------------------------
+2025-07-26 10:48:19 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:48:19 INFO     Training Time :[8.7 s]	Training Loss = 11.3638
+2025-07-26 10:48:19 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:48:19 INFO     hit@5:0.2548	hit@10:0.3261	hit@20:0.3808	hit@50:0.4425	ndcg@5:0.1398	ndcg@10:0.1631	ndcg@20:0.1770	ndcg@50:0.1893	
+2025-07-26 10:48:28 INFO     ----------------------------------------------------Epoch 22----------------------------------------------------
+2025-07-26 10:48:28 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:48:28 INFO     Training Time :[9.2 s]	Training Loss = 11.0997
+2025-07-26 10:48:29 INFO     Evaluation Time:[0.3 s]	  Eval Loss   = **
+2025-07-26 10:48:29 INFO     hit@5:0.2571	hit@10:0.3300	hit@20:0.3837	hit@50:0.4456	ndcg@5:0.1412	ndcg@10:0.1649	ndcg@20:0.1786	ndcg@50:0.1909	
+2025-07-26 10:48:38 INFO     ----------------------------------------------------Epoch 23----------------------------------------------------
+2025-07-26 10:48:38 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:48:38 INFO     Training Time :[8.9 s]	Training Loss = 11.5556
+2025-07-26 10:48:38 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:48:38 INFO     hit@5:0.2614	hit@10:0.3321	hit@20:0.3868	hit@50:0.4483	ndcg@5:0.1435	ndcg@10:0.1665	ndcg@20:0.1804	ndcg@50:0.1927	
+2025-07-26 10:48:47 INFO     ----------------------------------------------------Epoch 24----------------------------------------------------
+2025-07-26 10:48:47 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:48:47 INFO     Training Time :[9.1 s]	Training Loss = 11.8250
+2025-07-26 10:48:47 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:48:47 INFO     hit@5:0.2638	hit@10:0.3342	hit@20:0.3909	hit@50:0.4516	ndcg@5:0.1447	ndcg@10:0.1677	ndcg@20:0.1820	ndcg@50:0.1942	
+2025-07-26 10:48:56 INFO     ----------------------------------------------------Epoch 25----------------------------------------------------
+2025-07-26 10:48:56 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:48:56 INFO     Training Time :[8.8 s]	Training Loss = 12.2046
+2025-07-26 10:48:57 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:48:57 INFO     hit@5:0.2655	hit@10:0.3353	hit@20:0.3935	hit@50:0.4533	ndcg@5:0.1452	ndcg@10:0.1680	ndcg@20:0.1828	ndcg@50:0.1948	
+2025-07-26 10:49:05 INFO     ----------------------------------------------------Epoch 26----------------------------------------------------
+2025-07-26 10:49:05 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:49:05 INFO     Training Time :[8.7 s]	Training Loss = 11.8558
+2025-07-26 10:49:06 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:49:06 INFO     hit@5:0.2665	hit@10:0.3385	hit@20:0.3939	hit@50:0.4537	ndcg@5:0.1461	ndcg@10:0.1696	ndcg@20:0.1837	ndcg@50:0.1957	
+2025-07-26 10:49:15 INFO     ----------------------------------------------------Epoch 27----------------------------------------------------
+2025-07-26 10:49:15 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:49:15 INFO     Training Time :[8.8 s]	Training Loss = 10.8839
+2025-07-26 10:49:15 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:49:15 INFO     hit@5:0.2674	hit@10:0.3385	hit@20:0.3959	hit@50:0.4563	ndcg@5:0.1462	ndcg@10:0.1694	ndcg@20:0.1840	ndcg@50:0.1961	
+2025-07-26 10:49:24 INFO     ----------------------------------------------------Epoch 28----------------------------------------------------
+2025-07-26 10:49:24 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:49:24 INFO     Training Time :[9.0 s]	Training Loss = 10.4378
+2025-07-26 10:49:24 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:49:24 INFO     hit@5:0.2697	hit@10:0.3394	hit@20:0.3982	hit@50:0.4569	ndcg@5:0.1475	ndcg@10:0.1703	ndcg@20:0.1853	ndcg@50:0.1970	
+2025-07-26 10:49:33 INFO     ----------------------------------------------------Epoch 29----------------------------------------------------
+2025-07-26 10:49:33 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:49:33 INFO     Training Time :[9.2 s]	Training Loss = 10.6536
+2025-07-26 10:49:34 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:49:34 INFO     hit@5:0.2708	hit@10:0.3420	hit@20:0.3990	hit@50:0.4584	ndcg@5:0.1480	ndcg@10:0.1712	ndcg@20:0.1857	ndcg@50:0.1976	
+2025-07-26 10:49:43 INFO     ----------------------------------------------------Epoch 30----------------------------------------------------
+2025-07-26 10:49:43 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:49:43 INFO     Training Time :[9.2 s]	Training Loss = 9.4232
+2025-07-26 10:49:44 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:49:44 INFO     hit@5:0.2713	hit@10:0.3434	hit@20:0.4004	hit@50:0.4594	ndcg@5:0.1485	ndcg@10:0.1720	ndcg@20:0.1865	ndcg@50:0.1983	
+2025-07-26 10:49:53 INFO     ----------------------------------------------------Epoch 31----------------------------------------------------
+2025-07-26 10:49:53 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:49:53 INFO     Training Time :[9.5 s]	Training Loss = 9.5800
+2025-07-26 10:49:54 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:49:54 INFO     hit@5:0.2741	hit@10:0.3441	hit@20:0.4017	hit@50:0.4595	ndcg@5:0.1502	ndcg@10:0.1730	ndcg@20:0.1876	ndcg@50:0.1992	
+2025-07-26 10:50:03 INFO     ----------------------------------------------------Epoch 32----------------------------------------------------
+2025-07-26 10:50:03 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:50:03 INFO     Training Time :[9.4 s]	Training Loss = 9.9286
+2025-07-26 10:50:03 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:50:03 INFO     hit@5:0.2745	hit@10:0.3451	hit@20:0.4031	hit@50:0.4605	ndcg@5:0.1510	ndcg@10:0.1741	ndcg@20:0.1888	ndcg@50:0.2003	
+2025-07-26 10:50:13 INFO     ----------------------------------------------------Epoch 33----------------------------------------------------
+2025-07-26 10:50:13 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:50:13 INFO     Training Time :[9.4 s]	Training Loss = 9.7985
+2025-07-26 10:50:13 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:50:13 INFO     hit@5:0.2766	hit@10:0.3480	hit@20:0.4039	hit@50:0.4615	ndcg@5:0.1522	ndcg@10:0.1755	ndcg@20:0.1897	ndcg@50:0.2012	
+2025-07-26 10:50:22 INFO     ----------------------------------------------------Epoch 34----------------------------------------------------
+2025-07-26 10:50:22 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:50:22 INFO     Training Time :[9.0 s]	Training Loss = 10.8971
+2025-07-26 10:50:22 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:50:22 INFO     hit@5:0.2769	hit@10:0.3490	hit@20:0.4050	hit@50:0.4624	ndcg@5:0.1529	ndcg@10:0.1764	ndcg@20:0.1907	ndcg@50:0.2022	
+2025-07-26 10:50:32 INFO     ----------------------------------------------------Epoch 35----------------------------------------------------
+2025-07-26 10:50:32 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:50:32 INFO     Training Time :[9.1 s]	Training Loss = 10.9664
+2025-07-26 10:50:32 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:50:32 INFO     hit@5:0.2769	hit@10:0.3494	hit@20:0.4058	hit@50:0.4632	ndcg@5:0.1526	ndcg@10:0.1762	ndcg@20:0.1906	ndcg@50:0.2020	
+2025-07-26 10:50:32 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:50:41 INFO     ----------------------------------------------------Epoch 36----------------------------------------------------
+2025-07-26 10:50:41 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:50:41 INFO     Training Time :[9.2 s]	Training Loss = 10.4210
+2025-07-26 10:50:42 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:50:42 INFO     hit@5:0.2768	hit@10:0.3508	hit@20:0.4049	hit@50:0.4635	ndcg@5:0.1538	ndcg@10:0.1779	ndcg@20:0.1917	ndcg@50:0.2034	
+2025-07-26 10:50:50 INFO     ----------------------------------------------------Epoch 37----------------------------------------------------
+2025-07-26 10:50:50 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:50:50 INFO     Training Time :[8.9 s]	Training Loss = 9.4996
+2025-07-26 10:50:51 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:50:51 INFO     hit@5:0.2779	hit@10:0.3508	hit@20:0.4060	hit@50:0.4655	ndcg@5:0.1541	ndcg@10:0.1778	ndcg@20:0.1919	ndcg@50:0.2037	
+2025-07-26 10:51:00 INFO     ----------------------------------------------------Epoch 38----------------------------------------------------
+2025-07-26 10:51:00 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:51:00 INFO     Training Time :[8.7 s]	Training Loss = 10.6669
+2025-07-26 10:51:00 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:51:00 INFO     hit@5:0.2776	hit@10:0.3525	hit@20:0.4073	hit@50:0.4652	ndcg@5:0.1547	ndcg@10:0.1791	ndcg@20:0.1931	ndcg@50:0.2046	
+2025-07-26 10:51:09 INFO     ----------------------------------------------------Epoch 39----------------------------------------------------
+2025-07-26 10:51:09 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:51:09 INFO     Training Time :[9.4 s]	Training Loss = 13.8016
+2025-07-26 10:51:10 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:51:10 INFO     hit@5:0.2800	hit@10:0.3527	hit@20:0.4078	hit@50:0.4652	ndcg@5:0.1566	ndcg@10:0.1802	ndcg@20:0.1942	ndcg@50:0.2057	
+2025-07-26 10:51:19 INFO     ----------------------------------------------------Epoch 40----------------------------------------------------
+2025-07-26 10:51:19 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:51:19 INFO     Training Time :[9.3 s]	Training Loss = 11.7455
+2025-07-26 10:51:20 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:51:20 INFO     hit@5:0.2794	hit@10:0.3517	hit@20:0.4072	hit@50:0.4648	ndcg@5:0.1562	ndcg@10:0.1797	ndcg@20:0.1939	ndcg@50:0.2054	
+2025-07-26 10:51:20 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:51:29 INFO     ----------------------------------------------------Epoch 41----------------------------------------------------
+2025-07-26 10:51:29 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:51:29 INFO     Training Time :[9.2 s]	Training Loss = 11.0230
+2025-07-26 10:51:29 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:51:29 INFO     hit@5:0.2796	hit@10:0.3526	hit@20:0.4077	hit@50:0.4659	ndcg@5:0.1576	ndcg@10:0.1813	ndcg@20:0.1953	ndcg@50:0.2069	
+2025-07-26 10:51:38 INFO     ----------------------------------------------------Epoch 42----------------------------------------------------
+2025-07-26 10:51:38 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:51:38 INFO     Training Time :[9.0 s]	Training Loss = 10.7736
+2025-07-26 10:51:39 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:51:39 INFO     hit@5:0.2802	hit@10:0.3534	hit@20:0.4085	hit@50:0.4661	ndcg@5:0.1578	ndcg@10:0.1816	ndcg@20:0.1956	ndcg@50:0.2071	
+2025-07-26 10:51:48 INFO     ----------------------------------------------------Epoch 43----------------------------------------------------
+2025-07-26 10:51:48 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:51:48 INFO     Training Time :[9.2 s]	Training Loss = 12.5789
+2025-07-26 10:51:48 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:51:48 INFO     hit@5:0.2773	hit@10:0.3533	hit@20:0.4079	hit@50:0.4661	ndcg@5:0.1578	ndcg@10:0.1826	ndcg@20:0.1965	ndcg@50:0.2081	
+2025-07-26 10:51:58 INFO     ----------------------------------------------------Epoch 44----------------------------------------------------
+2025-07-26 10:51:58 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:51:58 INFO     Training Time :[9.5 s]	Training Loss = 11.2499
+2025-07-26 10:51:58 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:51:58 INFO     hit@5:0.2794	hit@10:0.3521	hit@20:0.4082	hit@50:0.4666	ndcg@5:0.1591	ndcg@10:0.1828	ndcg@20:0.1971	ndcg@50:0.2088	
+2025-07-26 10:52:07 INFO     ----------------------------------------------------Epoch 45----------------------------------------------------
+2025-07-26 10:52:07 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:52:07 INFO     Training Time :[9.2 s]	Training Loss = 10.1244
+2025-07-26 10:52:08 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:52:08 INFO     hit@5:0.2783	hit@10:0.3539	hit@20:0.4083	hit@50:0.4658	ndcg@5:0.1579	ndcg@10:0.1825	ndcg@20:0.1964	ndcg@50:0.2079	
+2025-07-26 10:52:08 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:52:17 INFO     ----------------------------------------------------Epoch 46----------------------------------------------------
+2025-07-26 10:52:17 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:52:17 INFO     Training Time :[9.6 s]	Training Loss = 10.6372
+2025-07-26 10:52:18 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:52:18 INFO     hit@5:0.2776	hit@10:0.3533	hit@20:0.4072	hit@50:0.4669	ndcg@5:0.1584	ndcg@10:0.1830	ndcg@20:0.1967	ndcg@50:0.2086	
+2025-07-26 10:52:18 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 10:52:27 INFO     ----------------------------------------------------Epoch 47----------------------------------------------------
+2025-07-26 10:52:27 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:52:27 INFO     Training Time :[8.9 s]	Training Loss = 7.5144
+2025-07-26 10:52:27 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:52:27 INFO     hit@5:0.2803	hit@10:0.3547	hit@20:0.4096	hit@50:0.4677	ndcg@5:0.1601	ndcg@10:0.1843	ndcg@20:0.1983	ndcg@50:0.2099	
+2025-07-26 10:52:36 INFO     ----------------------------------------------------Epoch 48----------------------------------------------------
+2025-07-26 10:52:36 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:52:36 INFO     Training Time :[9.2 s]	Training Loss = 7.9580
+2025-07-26 10:52:37 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:52:37 INFO     hit@5:0.2826	hit@10:0.3557	hit@20:0.4111	hit@50:0.4687	ndcg@5:0.1611	ndcg@10:0.1849	ndcg@20:0.1990	ndcg@50:0.2105	
+2025-07-26 10:52:45 INFO     ----------------------------------------------------Epoch 49----------------------------------------------------
+2025-07-26 10:52:45 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:52:45 INFO     Training Time :[8.8 s]	Training Loss = 9.3779
+2025-07-26 10:52:46 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:52:46 INFO     hit@5:0.2825	hit@10:0.3555	hit@20:0.4109	hit@50:0.4685	ndcg@5:0.1623	ndcg@10:0.1862	ndcg@20:0.2002	ndcg@50:0.2117	
+2025-07-26 10:52:56 INFO     ----------------------------------------------------Epoch 50----------------------------------------------------
+2025-07-26 10:52:56 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:52:56 INFO     Training Time :[9.6 s]	Training Loss = 8.5542
+2025-07-26 10:52:56 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:52:56 INFO     hit@5:0.2821	hit@10:0.3559	hit@20:0.4109	hit@50:0.4678	ndcg@5:0.1634	ndcg@10:0.1874	ndcg@20:0.2014	ndcg@50:0.2129	
+2025-07-26 10:53:06 INFO     ----------------------------------------------------Epoch 51----------------------------------------------------
+2025-07-26 10:53:06 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:53:06 INFO     Training Time :[9.6 s]	Training Loss = 8.2562
+2025-07-26 10:53:06 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:53:06 INFO     hit@5:0.2835	hit@10:0.3560	hit@20:0.4119	hit@50:0.4682	ndcg@5:0.1645	ndcg@10:0.1882	ndcg@20:0.2024	ndcg@50:0.2137	
+2025-07-26 10:53:15 INFO     ----------------------------------------------------Epoch 52----------------------------------------------------
+2025-07-26 10:53:15 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:53:15 INFO     Training Time :[8.9 s]	Training Loss = 8.3835
+2025-07-26 10:53:15 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:53:15 INFO     hit@5:0.2841	hit@10:0.3566	hit@20:0.4122	hit@50:0.4708	ndcg@5:0.1657	ndcg@10:0.1893	ndcg@20:0.2035	ndcg@50:0.2152	
+2025-07-26 10:53:25 INFO     ----------------------------------------------------Epoch 53----------------------------------------------------
+2025-07-26 10:53:25 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:53:25 INFO     Training Time :[9.7 s]	Training Loss = 9.2798
+2025-07-26 10:53:26 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:53:26 INFO     hit@5:0.2846	hit@10:0.3583	hit@20:0.4125	hit@50:0.4697	ndcg@5:0.1673	ndcg@10:0.1913	ndcg@20:0.2051	ndcg@50:0.2165	
+2025-07-26 10:53:35 INFO     ----------------------------------------------------Epoch 54----------------------------------------------------
+2025-07-26 10:53:35 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:53:35 INFO     Training Time :[9.4 s]	Training Loss = 8.5650
+2025-07-26 10:53:35 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:53:35 INFO     hit@5:0.2846	hit@10:0.3586	hit@20:0.4121	hit@50:0.4705	ndcg@5:0.1667	ndcg@10:0.1908	ndcg@20:0.2044	ndcg@50:0.2161	
+2025-07-26 10:53:35 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:53:44 INFO     ----------------------------------------------------Epoch 55----------------------------------------------------
+2025-07-26 10:53:44 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:53:44 INFO     Training Time :[9.1 s]	Training Loss = 8.2133
+2025-07-26 10:53:45 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:53:45 INFO     hit@5:0.2855	hit@10:0.3589	hit@20:0.4133	hit@50:0.4702	ndcg@5:0.1677	ndcg@10:0.1915	ndcg@20:0.2053	ndcg@50:0.2167	
+2025-07-26 10:53:55 INFO     ----------------------------------------------------Epoch 56----------------------------------------------------
+2025-07-26 10:53:55 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:53:55 INFO     Training Time :[9.7 s]	Training Loss = 9.5834
+2025-07-26 10:53:55 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:53:55 INFO     hit@5:0.2858	hit@10:0.3583	hit@20:0.4136	hit@50:0.4711	ndcg@5:0.1690	ndcg@10:0.1925	ndcg@20:0.2066	ndcg@50:0.2181	
+2025-07-26 10:54:05 INFO     ----------------------------------------------------Epoch 57----------------------------------------------------
+2025-07-26 10:54:05 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:54:05 INFO     Training Time :[10.1 s]	Training Loss = 9.0879
+2025-07-26 10:54:06 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:54:06 INFO     hit@5:0.2858	hit@10:0.3586	hit@20:0.4136	hit@50:0.4714	ndcg@5:0.1699	ndcg@10:0.1936	ndcg@20:0.2076	ndcg@50:0.2191	
+2025-07-26 10:54:16 INFO     ----------------------------------------------------Epoch 58----------------------------------------------------
+2025-07-26 10:54:16 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:54:16 INFO     Training Time :[10.1 s]	Training Loss = 10.0154
+2025-07-26 10:54:16 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:54:16 INFO     hit@5:0.2879	hit@10:0.3584	hit@20:0.4135	hit@50:0.4706	ndcg@5:0.1699	ndcg@10:0.1929	ndcg@20:0.2069	ndcg@50:0.2183	
+2025-07-26 10:54:16 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:54:26 INFO     ----------------------------------------------------Epoch 59----------------------------------------------------
+2025-07-26 10:54:26 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:54:26 INFO     Training Time :[9.8 s]	Training Loss = 9.8690
+2025-07-26 10:54:26 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:54:26 INFO     hit@5:0.2854	hit@10:0.3590	hit@20:0.4134	hit@50:0.4703	ndcg@5:0.1705	ndcg@10:0.1945	ndcg@20:0.2083	ndcg@50:0.2197	
+2025-07-26 10:54:36 INFO     ----------------------------------------------------Epoch 60----------------------------------------------------
+2025-07-26 10:54:36 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:54:36 INFO     Training Time :[9.6 s]	Training Loss = 9.0453
+2025-07-26 10:54:36 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:54:36 INFO     hit@5:0.2862	hit@10:0.3583	hit@20:0.4132	hit@50:0.4704	ndcg@5:0.1716	ndcg@10:0.1951	ndcg@20:0.2090	ndcg@50:0.2205	
+2025-07-26 10:54:46 INFO     ----------------------------------------------------Epoch 61----------------------------------------------------
+2025-07-26 10:54:46 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:54:46 INFO     Training Time :[9.6 s]	Training Loss = 8.5659
+2025-07-26 10:54:46 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:54:46 INFO     hit@5:0.2860	hit@10:0.3576	hit@20:0.4126	hit@50:0.4701	ndcg@5:0.1721	ndcg@10:0.1954	ndcg@20:0.2094	ndcg@50:0.2209	
+2025-07-26 10:54:56 INFO     ----------------------------------------------------Epoch 62----------------------------------------------------
+2025-07-26 10:54:56 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:54:56 INFO     Training Time :[9.4 s]	Training Loss = 9.6710
+2025-07-26 10:54:56 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:54:56 INFO     hit@5:0.2861	hit@10:0.3585	hit@20:0.4130	hit@50:0.4716	ndcg@5:0.1733	ndcg@10:0.1969	ndcg@20:0.2108	ndcg@50:0.2225	
+2025-07-26 10:55:06 INFO     ----------------------------------------------------Epoch 63----------------------------------------------------
+2025-07-26 10:55:06 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:55:06 INFO     Training Time :[9.3 s]	Training Loss = 9.1558
+2025-07-26 10:55:06 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:55:06 INFO     hit@5:0.2875	hit@10:0.3589	hit@20:0.4145	hit@50:0.4712	ndcg@5:0.1731	ndcg@10:0.1963	ndcg@20:0.2104	ndcg@50:0.2218	
+2025-07-26 10:55:06 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:55:16 INFO     ----------------------------------------------------Epoch 64----------------------------------------------------
+2025-07-26 10:55:16 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:55:16 INFO     Training Time :[9.9 s]	Training Loss = 10.0598
+2025-07-26 10:55:16 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:55:16 INFO     hit@5:0.2865	hit@10:0.3594	hit@20:0.4134	hit@50:0.4708	ndcg@5:0.1729	ndcg@10:0.1967	ndcg@20:0.2104	ndcg@50:0.2219	
+2025-07-26 10:55:16 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 10:55:26 INFO     ----------------------------------------------------Epoch 65----------------------------------------------------
+2025-07-26 10:55:26 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:55:26 INFO     Training Time :[9.9 s]	Training Loss = 13.4746
+2025-07-26 10:55:27 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:55:27 INFO     hit@5:0.2866	hit@10:0.3577	hit@20:0.4130	hit@50:0.4695	ndcg@5:0.1742	ndcg@10:0.1973	ndcg@20:0.2113	ndcg@50:0.2227	
+2025-07-26 10:55:36 INFO     ----------------------------------------------------Epoch 66----------------------------------------------------
+2025-07-26 10:55:36 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:55:36 INFO     Training Time :[9.9 s]	Training Loss = 12.2427
+2025-07-26 10:55:37 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:55:37 INFO     hit@5:0.2872	hit@10:0.3575	hit@20:0.4121	hit@50:0.4691	ndcg@5:0.1737	ndcg@10:0.1966	ndcg@20:0.2105	ndcg@50:0.2219	
+2025-07-26 10:55:37 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:55:46 INFO     ----------------------------------------------------Epoch 67----------------------------------------------------
+2025-07-26 10:55:46 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:55:46 INFO     Training Time :[9.5 s]	Training Loss = 11.4972
+2025-07-26 10:55:47 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:55:47 INFO     hit@5:0.2874	hit@10:0.3570	hit@20:0.4114	hit@50:0.4690	ndcg@5:0.1744	ndcg@10:0.1970	ndcg@20:0.2109	ndcg@50:0.2225	
+2025-07-26 10:55:47 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 10:55:56 INFO     ----------------------------------------------------Epoch 68----------------------------------------------------
+2025-07-26 10:55:56 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:55:56 INFO     Training Time :[8.9 s]	Training Loss = 10.4651
+2025-07-26 10:55:56 INFO     Evaluation Time:[0.3 s]	  Eval Loss   = **
+2025-07-26 10:55:56 INFO     hit@5:0.2846	hit@10:0.3575	hit@20:0.4128	hit@50:0.4692	ndcg@5:0.1745	ndcg@10:0.1982	ndcg@20:0.2123	ndcg@50:0.2235	
+2025-07-26 10:56:06 INFO     ----------------------------------------------------Epoch 69----------------------------------------------------
+2025-07-26 10:56:06 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:56:06 INFO     Training Time :[9.6 s]	Training Loss = 9.0410
+2025-07-26 10:56:06 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:56:06 INFO     hit@5:0.2870	hit@10:0.3578	hit@20:0.4131	hit@50:0.4703	ndcg@5:0.1756	ndcg@10:0.1987	ndcg@20:0.2127	ndcg@50:0.2241	
+2025-07-26 10:56:16 INFO     ----------------------------------------------------Epoch 70----------------------------------------------------
+2025-07-26 10:56:16 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:56:16 INFO     Training Time :[9.9 s]	Training Loss = 10.1817
+2025-07-26 10:56:16 INFO     Evaluation Time:[0.3 s]	  Eval Loss   = **
+2025-07-26 10:56:16 INFO     hit@5:0.2865	hit@10:0.3587	hit@20:0.4127	hit@50:0.4696	ndcg@5:0.1755	ndcg@10:0.1990	ndcg@20:0.2127	ndcg@50:0.2241	
+2025-07-26 10:56:26 INFO     ----------------------------------------------------Epoch 71----------------------------------------------------
+2025-07-26 10:56:26 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:56:26 INFO     Training Time :[9.8 s]	Training Loss = 11.9160
+2025-07-26 10:56:27 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:56:27 INFO     hit@5:0.2861	hit@10:0.3566	hit@20:0.4122	hit@50:0.4693	ndcg@5:0.1763	ndcg@10:0.1992	ndcg@20:0.2133	ndcg@50:0.2248	
+2025-07-26 10:56:36 INFO     ----------------------------------------------------Epoch 72----------------------------------------------------
+2025-07-26 10:56:36 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:56:36 INFO     Training Time :[9.7 s]	Training Loss = 10.0394
+2025-07-26 10:56:37 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:56:37 INFO     hit@5:0.2871	hit@10:0.3565	hit@20:0.4125	hit@50:0.4696	ndcg@5:0.1770	ndcg@10:0.1996	ndcg@20:0.2138	ndcg@50:0.2252	
+2025-07-26 10:56:47 INFO     ----------------------------------------------------Epoch 73----------------------------------------------------
+2025-07-26 10:56:47 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:56:47 INFO     Training Time :[9.9 s]	Training Loss = 8.9883
+2025-07-26 10:56:47 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:56:47 INFO     hit@5:0.2874	hit@10:0.3570	hit@20:0.4119	hit@50:0.4706	ndcg@5:0.1776	ndcg@10:0.2002	ndcg@20:0.2142	ndcg@50:0.2259	
+2025-07-26 10:56:57 INFO     ----------------------------------------------------Epoch 74----------------------------------------------------
+2025-07-26 10:56:57 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:56:57 INFO     Training Time :[9.9 s]	Training Loss = 9.0081
+2025-07-26 10:56:58 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:56:58 INFO     hit@5:0.2875	hit@10:0.3575	hit@20:0.4119	hit@50:0.4700	ndcg@5:0.1777	ndcg@10:0.2006	ndcg@20:0.2144	ndcg@50:0.2261	
+2025-07-26 10:57:07 INFO     ----------------------------------------------------Epoch 75----------------------------------------------------
+2025-07-26 10:57:07 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:57:07 INFO     Training Time :[9.8 s]	Training Loss = 10.9894
+2025-07-26 10:57:08 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:57:08 INFO     hit@5:0.2866	hit@10:0.3579	hit@20:0.4123	hit@50:0.4699	ndcg@5:0.1774	ndcg@10:0.2007	ndcg@20:0.2145	ndcg@50:0.2260	
+2025-07-26 10:57:18 INFO     ----------------------------------------------------Epoch 76----------------------------------------------------
+2025-07-26 10:57:18 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:57:18 INFO     Training Time :[9.6 s]	Training Loss = 12.2749
+2025-07-26 10:57:18 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:57:18 INFO     hit@5:0.2863	hit@10:0.3566	hit@20:0.4119	hit@50:0.4692	ndcg@5:0.1783	ndcg@10:0.2011	ndcg@20:0.2152	ndcg@50:0.2266	
+2025-07-26 10:57:28 INFO     ----------------------------------------------------Epoch 77----------------------------------------------------
+2025-07-26 10:57:28 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:57:28 INFO     Training Time :[9.7 s]	Training Loss = 10.3522
+2025-07-26 10:57:28 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:57:28 INFO     hit@5:0.2871	hit@10:0.3574	hit@20:0.4123	hit@50:0.4703	ndcg@5:0.1790	ndcg@10:0.2018	ndcg@20:0.2157	ndcg@50:0.2273	
+2025-07-26 10:57:38 INFO     ----------------------------------------------------Epoch 78----------------------------------------------------
+2025-07-26 10:57:38 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:57:38 INFO     Training Time :[9.9 s]	Training Loss = 9.3722
+2025-07-26 10:57:39 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:57:39 INFO     hit@5:0.2860	hit@10:0.3564	hit@20:0.4122	hit@50:0.4695	ndcg@5:0.1787	ndcg@10:0.2017	ndcg@20:0.2158	ndcg@50:0.2273	
+2025-07-26 10:57:48 INFO     ----------------------------------------------------Epoch 79----------------------------------------------------
+2025-07-26 10:57:48 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:57:48 INFO     Training Time :[9.7 s]	Training Loss = 8.4617
+2025-07-26 10:57:49 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:57:49 INFO     hit@5:0.2862	hit@10:0.3574	hit@20:0.4121	hit@50:0.4705	ndcg@5:0.1786	ndcg@10:0.2018	ndcg@20:0.2156	ndcg@50:0.2273	
+2025-07-26 10:57:49 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:57:58 INFO     ----------------------------------------------------Epoch 80----------------------------------------------------
+2025-07-26 10:57:58 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:57:58 INFO     Training Time :[9.7 s]	Training Loss = 11.2206
+2025-07-26 10:57:59 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:57:59 INFO     hit@5:0.2878	hit@10:0.3564	hit@20:0.4112	hit@50:0.4702	ndcg@5:0.1800	ndcg@10:0.2023	ndcg@20:0.2163	ndcg@50:0.2281	
+2025-07-26 10:58:09 INFO     ----------------------------------------------------Epoch 81----------------------------------------------------
+2025-07-26 10:58:09 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:58:09 INFO     Training Time :[10.0 s]	Training Loss = 11.4026
+2025-07-26 10:58:09 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:58:09 INFO     hit@5:0.2871	hit@10:0.3573	hit@20:0.4117	hit@50:0.4703	ndcg@5:0.1798	ndcg@10:0.2026	ndcg@20:0.2164	ndcg@50:0.2282	
+2025-07-26 10:58:19 INFO     ----------------------------------------------------Epoch 82----------------------------------------------------
+2025-07-26 10:58:19 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:58:19 INFO     Training Time :[10.0 s]	Training Loss = 11.1777
+2025-07-26 10:58:20 INFO     Evaluation Time:[0.3 s]	  Eval Loss   = **
+2025-07-26 10:58:20 INFO     hit@5:0.2862	hit@10:0.3571	hit@20:0.4118	hit@50:0.4709	ndcg@5:0.1798	ndcg@10:0.2029	ndcg@20:0.2167	ndcg@50:0.2286	
+2025-07-26 10:58:29 INFO     ----------------------------------------------------Epoch 83----------------------------------------------------
+2025-07-26 10:58:29 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:58:29 INFO     Training Time :[9.7 s]	Training Loss = 9.8206
+2025-07-26 10:58:30 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:58:30 INFO     hit@5:0.2872	hit@10:0.3579	hit@20:0.4109	hit@50:0.4688	ndcg@5:0.1808	ndcg@10:0.2038	ndcg@20:0.2173	ndcg@50:0.2289	
+2025-07-26 10:58:40 INFO     ----------------------------------------------------Epoch 84----------------------------------------------------
+2025-07-26 10:58:40 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:58:40 INFO     Training Time :[10.3 s]	Training Loss = 10.9420
+2025-07-26 10:58:41 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:58:41 INFO     hit@5:0.2874	hit@10:0.3571	hit@20:0.4124	hit@50:0.4700	ndcg@5:0.1809	ndcg@10:0.2035	ndcg@20:0.2176	ndcg@50:0.2291	
+2025-07-26 10:58:51 INFO     ----------------------------------------------------Epoch 85----------------------------------------------------
+2025-07-26 10:58:51 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:58:51 INFO     Training Time :[9.9 s]	Training Loss = 9.9202
+2025-07-26 10:58:51 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:58:51 INFO     hit@5:0.2868	hit@10:0.3560	hit@20:0.4119	hit@50:0.4708	ndcg@5:0.1802	ndcg@10:0.2027	ndcg@20:0.2169	ndcg@50:0.2287	
+2025-07-26 10:58:51 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:59:01 INFO     ----------------------------------------------------Epoch 86----------------------------------------------------
+2025-07-26 10:59:01 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:59:01 INFO     Training Time :[10.0 s]	Training Loss = 8.2817
+2025-07-26 10:59:01 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:59:01 INFO     hit@5:0.2866	hit@10:0.3563	hit@20:0.4109	hit@50:0.4705	ndcg@5:0.1808	ndcg@10:0.2034	ndcg@20:0.2173	ndcg@50:0.2293	
+2025-07-26 10:59:01 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 10:59:11 INFO     ----------------------------------------------------Epoch 87----------------------------------------------------
+2025-07-26 10:59:11 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:59:11 INFO     Training Time :[9.4 s]	Training Loss = 8.2930
+2025-07-26 10:59:11 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:59:11 INFO     hit@5:0.2875	hit@10:0.3568	hit@20:0.4118	hit@50:0.4709	ndcg@5:0.1818	ndcg@10:0.2043	ndcg@20:0.2183	ndcg@50:0.2301	
+2025-07-26 10:59:20 INFO     ----------------------------------------------------Epoch 88----------------------------------------------------
+2025-07-26 10:59:20 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:59:20 INFO     Training Time :[9.2 s]	Training Loss = 10.0260
+2025-07-26 10:59:21 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:59:21 INFO     hit@5:0.2894	hit@10:0.3571	hit@20:0.4122	hit@50:0.4716	ndcg@5:0.1836	ndcg@10:0.2056	ndcg@20:0.2196	ndcg@50:0.2314	
+2025-07-26 10:59:30 INFO     ----------------------------------------------------Epoch 89----------------------------------------------------
+2025-07-26 10:59:30 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:59:30 INFO     Training Time :[9.0 s]	Training Loss = 9.2426
+2025-07-26 10:59:30 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 10:59:30 INFO     hit@5:0.2879	hit@10:0.3572	hit@20:0.4114	hit@50:0.4718	ndcg@5:0.1831	ndcg@10:0.2057	ndcg@20:0.2194	ndcg@50:0.2315	
+2025-07-26 10:59:30 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 10:59:39 INFO     ----------------------------------------------------Epoch 90----------------------------------------------------
+2025-07-26 10:59:39 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:59:39 INFO     Training Time :[9.1 s]	Training Loss = 8.7238
+2025-07-26 10:59:40 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:59:40 INFO     hit@5:0.2884	hit@10:0.3579	hit@20:0.4117	hit@50:0.4724	ndcg@5:0.1839	ndcg@10:0.2065	ndcg@20:0.2202	ndcg@50:0.2323	
+2025-07-26 10:59:49 INFO     ----------------------------------------------------Epoch 91----------------------------------------------------
+2025-07-26 10:59:49 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:59:49 INFO     Training Time :[9.2 s]	Training Loss = 9.0613
+2025-07-26 10:59:49 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 10:59:49 INFO     hit@5:0.2896	hit@10:0.3581	hit@20:0.4121	hit@50:0.4730	ndcg@5:0.1843	ndcg@10:0.2066	ndcg@20:0.2203	ndcg@50:0.2324	
+2025-07-26 10:59:58 INFO     ----------------------------------------------------Epoch 92----------------------------------------------------
+2025-07-26 10:59:58 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 10:59:58 INFO     Training Time :[8.7 s]	Training Loss = 9.9947
+2025-07-26 10:59:58 INFO     Evaluation Time:[0.3 s]	  Eval Loss   = **
+2025-07-26 10:59:58 INFO     hit@5:0.2892	hit@10:0.3576	hit@20:0.4122	hit@50:0.4726	ndcg@5:0.1839	ndcg@10:0.2061	ndcg@20:0.2199	ndcg@50:0.2320	
+2025-07-26 10:59:58 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:00:07 INFO     ----------------------------------------------------Epoch 93----------------------------------------------------
+2025-07-26 11:00:07 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:00:07 INFO     Training Time :[9.0 s]	Training Loss = 9.9889
+2025-07-26 11:00:08 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:00:08 INFO     hit@5:0.2892	hit@10:0.3577	hit@20:0.4114	hit@50:0.4720	ndcg@5:0.1845	ndcg@10:0.2068	ndcg@20:0.2204	ndcg@50:0.2326	
+2025-07-26 11:00:17 INFO     ----------------------------------------------------Epoch 94----------------------------------------------------
+2025-07-26 11:00:17 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:00:17 INFO     Training Time :[9.1 s]	Training Loss = 9.1064
+2025-07-26 11:00:17 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:00:17 INFO     hit@5:0.2878	hit@10:0.3571	hit@20:0.4112	hit@50:0.4715	ndcg@5:0.1845	ndcg@10:0.2071	ndcg@20:0.2208	ndcg@50:0.2328	
+2025-07-26 11:00:27 INFO     ----------------------------------------------------Epoch 95----------------------------------------------------
+2025-07-26 11:00:27 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:00:27 INFO     Training Time :[9.2 s]	Training Loss = 9.2826
+2025-07-26 11:00:27 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:00:27 INFO     hit@5:0.2889	hit@10:0.3577	hit@20:0.4112	hit@50:0.4715	ndcg@5:0.1847	ndcg@10:0.2071	ndcg@20:0.2207	ndcg@50:0.2327	
+2025-07-26 11:00:27 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:00:36 INFO     ----------------------------------------------------Epoch 96----------------------------------------------------
+2025-07-26 11:00:36 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:00:36 INFO     Training Time :[8.9 s]	Training Loss = 8.3380
+2025-07-26 11:00:36 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:00:36 INFO     hit@5:0.2884	hit@10:0.3573	hit@20:0.4109	hit@50:0.4721	ndcg@5:0.1847	ndcg@10:0.2071	ndcg@20:0.2207	ndcg@50:0.2329	
+2025-07-26 11:00:36 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:00:45 INFO     ----------------------------------------------------Epoch 97----------------------------------------------------
+2025-07-26 11:00:45 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:00:45 INFO     Training Time :[8.9 s]	Training Loss = 8.1967
+2025-07-26 11:00:45 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:00:45 INFO     hit@5:0.2890	hit@10:0.3580	hit@20:0.4117	hit@50:0.4713	ndcg@5:0.1845	ndcg@10:0.2070	ndcg@20:0.2206	ndcg@50:0.2326	
+2025-07-26 11:00:45 INFO     EarlyStopping Counter: 3 out of 40
+2025-07-26 11:00:54 INFO     ----------------------------------------------------Epoch 98----------------------------------------------------
+2025-07-26 11:00:54 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:00:54 INFO     Training Time :[9.0 s]	Training Loss = 9.4194
+2025-07-26 11:00:55 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:00:55 INFO     hit@5:0.2889	hit@10:0.3571	hit@20:0.4137	hit@50:0.4709	ndcg@5:0.1857	ndcg@10:0.2079	ndcg@20:0.2223	ndcg@50:0.2337	
+2025-07-26 11:01:04 INFO     ----------------------------------------------------Epoch 99----------------------------------------------------
+2025-07-26 11:01:04 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:01:04 INFO     Training Time :[9.5 s]	Training Loss = 9.3072
+2025-07-26 11:01:05 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:01:05 INFO     hit@5:0.2880	hit@10:0.3575	hit@20:0.4126	hit@50:0.4727	ndcg@5:0.1857	ndcg@10:0.2083	ndcg@20:0.2223	ndcg@50:0.2342	
+2025-07-26 11:01:05 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:01:14 INFO     ----------------------------------------------------Epoch 100----------------------------------------------------
+2025-07-26 11:01:14 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:01:14 INFO     Training Time :[8.9 s]	Training Loss = 8.5555
+2025-07-26 11:01:14 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:01:14 INFO     hit@5:0.2875	hit@10:0.3579	hit@20:0.4123	hit@50:0.4721	ndcg@5:0.1855	ndcg@10:0.2084	ndcg@20:0.2222	ndcg@50:0.2342	
+2025-07-26 11:01:14 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:01:24 INFO     ----------------------------------------------------Epoch 101----------------------------------------------------
+2025-07-26 11:01:24 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:01:24 INFO     Training Time :[9.5 s]	Training Loss = 11.1314
+2025-07-26 11:01:24 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:01:24 INFO     hit@5:0.2892	hit@10:0.3575	hit@20:0.4130	hit@50:0.4709	ndcg@5:0.1861	ndcg@10:0.2083	ndcg@20:0.2224	ndcg@50:0.2340	
+2025-07-26 11:01:33 INFO     ----------------------------------------------------Epoch 102----------------------------------------------------
+2025-07-26 11:01:33 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:01:33 INFO     Training Time :[8.8 s]	Training Loss = 11.4966
+2025-07-26 11:01:33 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:01:33 INFO     hit@5:0.2875	hit@10:0.3594	hit@20:0.4123	hit@50:0.4722	ndcg@5:0.1857	ndcg@10:0.2090	ndcg@20:0.2224	ndcg@50:0.2344	
+2025-07-26 11:01:33 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:01:42 INFO     ----------------------------------------------------Epoch 103----------------------------------------------------
+2025-07-26 11:01:42 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:01:42 INFO     Training Time :[9.3 s]	Training Loss = 9.3104
+2025-07-26 11:01:43 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:01:43 INFO     hit@5:0.2877	hit@10:0.3577	hit@20:0.4119	hit@50:0.4729	ndcg@5:0.1861	ndcg@10:0.2089	ndcg@20:0.2227	ndcg@50:0.2349	
+2025-07-26 11:01:52 INFO     ----------------------------------------------------Epoch 104----------------------------------------------------
+2025-07-26 11:01:52 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:01:52 INFO     Training Time :[9.4 s]	Training Loss = 9.0325
+2025-07-26 11:01:53 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:01:53 INFO     hit@5:0.2878	hit@10:0.3583	hit@20:0.4118	hit@50:0.4716	ndcg@5:0.1862	ndcg@10:0.2091	ndcg@20:0.2227	ndcg@50:0.2347	
+2025-07-26 11:02:03 INFO     ----------------------------------------------------Epoch 105----------------------------------------------------
+2025-07-26 11:02:03 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:02:03 INFO     Training Time :[10.0 s]	Training Loss = 8.2657
+2025-07-26 11:02:03 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:02:03 INFO     hit@5:0.2875	hit@10:0.3593	hit@20:0.4127	hit@50:0.4725	ndcg@5:0.1874	ndcg@10:0.2108	ndcg@20:0.2243	ndcg@50:0.2362	
+2025-07-26 11:02:13 INFO     ----------------------------------------------------Epoch 106----------------------------------------------------
+2025-07-26 11:02:13 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:02:13 INFO     Training Time :[10.0 s]	Training Loss = 7.5954
+2025-07-26 11:02:14 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:02:14 INFO     hit@5:0.2887	hit@10:0.3582	hit@20:0.4118	hit@50:0.4709	ndcg@5:0.1874	ndcg@10:0.2101	ndcg@20:0.2237	ndcg@50:0.2355	
+2025-07-26 11:02:14 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:02:23 INFO     ----------------------------------------------------Epoch 107----------------------------------------------------
+2025-07-26 11:02:23 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:02:23 INFO     Training Time :[9.6 s]	Training Loss = 9.1770
+2025-07-26 11:02:24 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:02:24 INFO     hit@5:0.2904	hit@10:0.3588	hit@20:0.4127	hit@50:0.4717	ndcg@5:0.1879	ndcg@10:0.2101	ndcg@20:0.2238	ndcg@50:0.2355	
+2025-07-26 11:02:24 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:02:33 INFO     ----------------------------------------------------Epoch 108----------------------------------------------------
+2025-07-26 11:02:33 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:02:33 INFO     Training Time :[9.7 s]	Training Loss = 12.6084
+2025-07-26 11:02:34 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:02:34 INFO     hit@5:0.2887	hit@10:0.3573	hit@20:0.4126	hit@50:0.4701	ndcg@5:0.1882	ndcg@10:0.2105	ndcg@20:0.2245	ndcg@50:0.2360	
+2025-07-26 11:02:43 INFO     ----------------------------------------------------Epoch 109----------------------------------------------------
+2025-07-26 11:02:43 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:02:43 INFO     Training Time :[9.4 s]	Training Loss = 11.4982
+2025-07-26 11:02:44 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:02:44 INFO     hit@5:0.2887	hit@10:0.3585	hit@20:0.4113	hit@50:0.4718	ndcg@5:0.1878	ndcg@10:0.2104	ndcg@20:0.2238	ndcg@50:0.2359	
+2025-07-26 11:02:44 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:02:53 INFO     ----------------------------------------------------Epoch 110----------------------------------------------------
+2025-07-26 11:02:53 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:02:53 INFO     Training Time :[9.8 s]	Training Loss = 11.1161
+2025-07-26 11:02:54 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:02:54 INFO     hit@5:0.2886	hit@10:0.3571	hit@20:0.4117	hit@50:0.4714	ndcg@5:0.1876	ndcg@10:0.2099	ndcg@20:0.2238	ndcg@50:0.2357	
+2025-07-26 11:02:54 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:03:03 INFO     ----------------------------------------------------Epoch 111----------------------------------------------------
+2025-07-26 11:03:03 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:03:03 INFO     Training Time :[9.2 s]	Training Loss = 10.3446
+2025-07-26 11:03:03 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:03:03 INFO     hit@5:0.2896	hit@10:0.3568	hit@20:0.4119	hit@50:0.4713	ndcg@5:0.1888	ndcg@10:0.2107	ndcg@20:0.2246	ndcg@50:0.2365	
+2025-07-26 11:03:13 INFO     ----------------------------------------------------Epoch 112----------------------------------------------------
+2025-07-26 11:03:13 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:03:13 INFO     Training Time :[9.4 s]	Training Loss = 9.8907
+2025-07-26 11:03:13 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:03:13 INFO     hit@5:0.2888	hit@10:0.3584	hit@20:0.4118	hit@50:0.4715	ndcg@5:0.1879	ndcg@10:0.2106	ndcg@20:0.2241	ndcg@50:0.2360	
+2025-07-26 11:03:13 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:03:23 INFO     ----------------------------------------------------Epoch 113----------------------------------------------------
+2025-07-26 11:03:23 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:03:23 INFO     Training Time :[9.6 s]	Training Loss = 9.5105
+2025-07-26 11:03:23 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:03:23 INFO     hit@5:0.2872	hit@10:0.3581	hit@20:0.4102	hit@50:0.4711	ndcg@5:0.1888	ndcg@10:0.2118	ndcg@20:0.2250	ndcg@50:0.2372	
+2025-07-26 11:03:33 INFO     ----------------------------------------------------Epoch 114----------------------------------------------------
+2025-07-26 11:03:33 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:03:33 INFO     Training Time :[9.8 s]	Training Loss = 9.2825
+2025-07-26 11:03:34 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:03:34 INFO     hit@5:0.2885	hit@10:0.3590	hit@20:0.4109	hit@50:0.4712	ndcg@5:0.1887	ndcg@10:0.2117	ndcg@20:0.2248	ndcg@50:0.2368	
+2025-07-26 11:03:34 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:03:44 INFO     ----------------------------------------------------Epoch 115----------------------------------------------------
+2025-07-26 11:03:44 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:03:44 INFO     Training Time :[10.1 s]	Training Loss = 10.4204
+2025-07-26 11:03:44 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:03:44 INFO     hit@5:0.2891	hit@10:0.3580	hit@20:0.4118	hit@50:0.4708	ndcg@5:0.1895	ndcg@10:0.2119	ndcg@20:0.2255	ndcg@50:0.2373	
+2025-07-26 11:03:54 INFO     ----------------------------------------------------Epoch 116----------------------------------------------------
+2025-07-26 11:03:54 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:03:54 INFO     Training Time :[9.6 s]	Training Loss = 8.7627
+2025-07-26 11:03:54 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:03:54 INFO     hit@5:0.2885	hit@10:0.3562	hit@20:0.4105	hit@50:0.4706	ndcg@5:0.1896	ndcg@10:0.2116	ndcg@20:0.2254	ndcg@50:0.2375	
+2025-07-26 11:03:54 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:04:03 INFO     ----------------------------------------------------Epoch 117----------------------------------------------------
+2025-07-26 11:04:03 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:04:03 INFO     Training Time :[9.4 s]	Training Loss = 8.5140
+2025-07-26 11:04:04 INFO     Evaluation Time:[0.3 s]	  Eval Loss   = **
+2025-07-26 11:04:04 INFO     hit@5:0.2881	hit@10:0.3571	hit@20:0.4109	hit@50:0.4709	ndcg@5:0.1892	ndcg@10:0.2116	ndcg@20:0.2253	ndcg@50:0.2373	
+2025-07-26 11:04:04 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:04:14 INFO     ----------------------------------------------------Epoch 118----------------------------------------------------
+2025-07-26 11:04:14 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:04:14 INFO     Training Time :[10.0 s]	Training Loss = 7.8147
+2025-07-26 11:04:14 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:04:14 INFO     hit@5:0.2884	hit@10:0.3570	hit@20:0.4104	hit@50:0.4705	ndcg@5:0.1894	ndcg@10:0.2116	ndcg@20:0.2251	ndcg@50:0.2371	
+2025-07-26 11:04:14 INFO     EarlyStopping Counter: 3 out of 40
+2025-07-26 11:04:24 INFO     ----------------------------------------------------Epoch 119----------------------------------------------------
+2025-07-26 11:04:24 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:04:24 INFO     Training Time :[9.3 s]	Training Loss = 7.4928
+2025-07-26 11:04:24 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:04:24 INFO     hit@5:0.2885	hit@10:0.3582	hit@20:0.4108	hit@50:0.4706	ndcg@5:0.1900	ndcg@10:0.2126	ndcg@20:0.2259	ndcg@50:0.2379	
+2025-07-26 11:04:34 INFO     ----------------------------------------------------Epoch 120----------------------------------------------------
+2025-07-26 11:04:34 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:04:34 INFO     Training Time :[9.6 s]	Training Loss = 7.2830
+2025-07-26 11:04:34 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:04:34 INFO     hit@5:0.2886	hit@10:0.3574	hit@20:0.4115	hit@50:0.4707	ndcg@5:0.1909	ndcg@10:0.2133	ndcg@20:0.2269	ndcg@50:0.2387	
+2025-07-26 11:04:44 INFO     ----------------------------------------------------Epoch 121----------------------------------------------------
+2025-07-26 11:04:44 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:04:44 INFO     Training Time :[9.7 s]	Training Loss = 7.8303
+2025-07-26 11:04:44 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:04:44 INFO     hit@5:0.2898	hit@10:0.3569	hit@20:0.4109	hit@50:0.4711	ndcg@5:0.1909	ndcg@10:0.2128	ndcg@20:0.2265	ndcg@50:0.2386	
+2025-07-26 11:04:44 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:04:54 INFO     ----------------------------------------------------Epoch 122----------------------------------------------------
+2025-07-26 11:04:54 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:04:54 INFO     Training Time :[9.4 s]	Training Loss = 8.4631
+2025-07-26 11:04:54 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:04:54 INFO     hit@5:0.2898	hit@10:0.3580	hit@20:0.4116	hit@50:0.4707	ndcg@5:0.1907	ndcg@10:0.2129	ndcg@20:0.2265	ndcg@50:0.2383	
+2025-07-26 11:04:54 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:05:04 INFO     ----------------------------------------------------Epoch 123----------------------------------------------------
+2025-07-26 11:05:04 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:05:04 INFO     Training Time :[9.7 s]	Training Loss = 8.6725
+2025-07-26 11:05:04 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:05:04 INFO     hit@5:0.2895	hit@10:0.3571	hit@20:0.4127	hit@50:0.4715	ndcg@5:0.1909	ndcg@10:0.2130	ndcg@20:0.2271	ndcg@50:0.2388	
+2025-07-26 11:05:14 INFO     ----------------------------------------------------Epoch 124----------------------------------------------------
+2025-07-26 11:05:14 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:05:14 INFO     Training Time :[10.0 s]	Training Loss = 9.1628
+2025-07-26 11:05:15 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:05:15 INFO     hit@5:0.2903	hit@10:0.3563	hit@20:0.4111	hit@50:0.4716	ndcg@5:0.1913	ndcg@10:0.2127	ndcg@20:0.2267	ndcg@50:0.2387	
+2025-07-26 11:05:15 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:05:24 INFO     ----------------------------------------------------Epoch 125----------------------------------------------------
+2025-07-26 11:05:24 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:05:24 INFO     Training Time :[9.4 s]	Training Loss = 8.6783
+2025-07-26 11:05:25 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:05:25 INFO     hit@5:0.2908	hit@10:0.3584	hit@20:0.4119	hit@50:0.4709	ndcg@5:0.1913	ndcg@10:0.2132	ndcg@20:0.2268	ndcg@50:0.2386	
+2025-07-26 11:05:25 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:05:35 INFO     ----------------------------------------------------Epoch 126----------------------------------------------------
+2025-07-26 11:05:35 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:05:35 INFO     Training Time :[9.9 s]	Training Loss = 9.6006
+2025-07-26 11:05:35 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:05:35 INFO     hit@5:0.2912	hit@10:0.3597	hit@20:0.4117	hit@50:0.4688	ndcg@5:0.1929	ndcg@10:0.2152	ndcg@20:0.2283	ndcg@50:0.2397	
+2025-07-26 11:05:45 INFO     ----------------------------------------------------Epoch 127----------------------------------------------------
+2025-07-26 11:05:45 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:05:45 INFO     Training Time :[9.8 s]	Training Loss = 12.8932
+2025-07-26 11:05:45 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:05:45 INFO     hit@5:0.2900	hit@10:0.3573	hit@20:0.4109	hit@50:0.4678	ndcg@5:0.1905	ndcg@10:0.2124	ndcg@20:0.2259	ndcg@50:0.2374	
+2025-07-26 11:05:45 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:05:55 INFO     ----------------------------------------------------Epoch 128----------------------------------------------------
+2025-07-26 11:05:55 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:05:55 INFO     Training Time :[10.0 s]	Training Loss = 11.9823
+2025-07-26 11:05:56 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:05:56 INFO     hit@5:0.2887	hit@10:0.3581	hit@20:0.4114	hit@50:0.4703	ndcg@5:0.1907	ndcg@10:0.2132	ndcg@20:0.2267	ndcg@50:0.2385	
+2025-07-26 11:05:56 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:06:05 INFO     ----------------------------------------------------Epoch 129----------------------------------------------------
+2025-07-26 11:06:05 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:06:05 INFO     Training Time :[9.6 s]	Training Loss = 11.3163
+2025-07-26 11:06:06 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:06:06 INFO     hit@5:0.2886	hit@10:0.3573	hit@20:0.4114	hit@50:0.4692	ndcg@5:0.1907	ndcg@10:0.2130	ndcg@20:0.2267	ndcg@50:0.2382	
+2025-07-26 11:06:06 INFO     EarlyStopping Counter: 3 out of 40
+2025-07-26 11:06:16 INFO     ----------------------------------------------------Epoch 130----------------------------------------------------
+2025-07-26 11:06:16 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:06:16 INFO     Training Time :[10.0 s]	Training Loss = 10.7082
+2025-07-26 11:06:16 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:06:16 INFO     hit@5:0.2894	hit@10:0.3566	hit@20:0.4114	hit@50:0.4712	ndcg@5:0.1916	ndcg@10:0.2134	ndcg@20:0.2273	ndcg@50:0.2393	
+2025-07-26 11:06:16 INFO     EarlyStopping Counter: 4 out of 40
+2025-07-26 11:06:26 INFO     ----------------------------------------------------Epoch 131----------------------------------------------------
+2025-07-26 11:06:26 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:06:26 INFO     Training Time :[9.7 s]	Training Loss = 10.3716
+2025-07-26 11:06:26 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:06:26 INFO     hit@5:0.2888	hit@10:0.3570	hit@20:0.4114	hit@50:0.4708	ndcg@5:0.1914	ndcg@10:0.2136	ndcg@20:0.2274	ndcg@50:0.2392	
+2025-07-26 11:06:26 INFO     EarlyStopping Counter: 5 out of 40
+2025-07-26 11:06:36 INFO     ----------------------------------------------------Epoch 132----------------------------------------------------
+2025-07-26 11:06:36 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:06:36 INFO     Training Time :[9.7 s]	Training Loss = 9.6723
+2025-07-26 11:06:37 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:06:37 INFO     hit@5:0.2900	hit@10:0.3571	hit@20:0.4118	hit@50:0.4712	ndcg@5:0.1920	ndcg@10:0.2138	ndcg@20:0.2276	ndcg@50:0.2395	
+2025-07-26 11:06:37 INFO     EarlyStopping Counter: 6 out of 40
+2025-07-26 11:06:47 INFO     ----------------------------------------------------Epoch 133----------------------------------------------------
+2025-07-26 11:06:47 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:06:47 INFO     Training Time :[9.9 s]	Training Loss = 10.3638
+2025-07-26 11:06:47 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:06:47 INFO     hit@5:0.2890	hit@10:0.3572	hit@20:0.4120	hit@50:0.4705	ndcg@5:0.1921	ndcg@10:0.2142	ndcg@20:0.2281	ndcg@50:0.2398	
+2025-07-26 11:06:47 INFO     EarlyStopping Counter: 7 out of 40
+2025-07-26 11:06:56 INFO     ----------------------------------------------------Epoch 134----------------------------------------------------
+2025-07-26 11:06:56 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:06:56 INFO     Training Time :[9.5 s]	Training Loss = 9.6047
+2025-07-26 11:06:57 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:06:57 INFO     hit@5:0.2893	hit@10:0.3573	hit@20:0.4107	hit@50:0.4711	ndcg@5:0.1928	ndcg@10:0.2149	ndcg@20:0.2284	ndcg@50:0.2405	
+2025-07-26 11:07:07 INFO     ----------------------------------------------------Epoch 135----------------------------------------------------
+2025-07-26 11:07:07 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:07:07 INFO     Training Time :[10.0 s]	Training Loss = 11.1272
+2025-07-26 11:07:07 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:07:07 INFO     hit@5:0.2892	hit@10:0.3570	hit@20:0.4113	hit@50:0.4701	ndcg@5:0.1922	ndcg@10:0.2142	ndcg@20:0.2280	ndcg@50:0.2397	
+2025-07-26 11:07:07 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:07:17 INFO     ----------------------------------------------------Epoch 136----------------------------------------------------
+2025-07-26 11:07:17 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:07:17 INFO     Training Time :[10.0 s]	Training Loss = 12.2444
+2025-07-26 11:07:18 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:07:18 INFO     hit@5:0.2890	hit@10:0.3568	hit@20:0.4106	hit@50:0.4693	ndcg@5:0.1917	ndcg@10:0.2137	ndcg@20:0.2273	ndcg@50:0.2391	
+2025-07-26 11:07:18 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:07:28 INFO     ----------------------------------------------------Epoch 137----------------------------------------------------
+2025-07-26 11:07:28 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:07:28 INFO     Training Time :[10.5 s]	Training Loss = 11.3225
+2025-07-26 11:07:29 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:07:29 INFO     hit@5:0.2884	hit@10:0.3574	hit@20:0.4115	hit@50:0.4693	ndcg@5:0.1920	ndcg@10:0.2144	ndcg@20:0.2281	ndcg@50:0.2397	
+2025-07-26 11:07:29 INFO     EarlyStopping Counter: 3 out of 40
+2025-07-26 11:07:39 INFO     ----------------------------------------------------Epoch 138----------------------------------------------------
+2025-07-26 11:07:39 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:07:39 INFO     Training Time :[10.1 s]	Training Loss = 9.2418
+2025-07-26 11:07:39 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:07:39 INFO     hit@5:0.2876	hit@10:0.3574	hit@20:0.4104	hit@50:0.4699	ndcg@5:0.1916	ndcg@10:0.2143	ndcg@20:0.2276	ndcg@50:0.2395	
+2025-07-26 11:07:39 INFO     EarlyStopping Counter: 4 out of 40
+2025-07-26 11:07:49 INFO     ----------------------------------------------------Epoch 139----------------------------------------------------
+2025-07-26 11:07:49 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:07:49 INFO     Training Time :[10.0 s]	Training Loss = 8.3095
+2025-07-26 11:07:50 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:07:50 INFO     hit@5:0.2881	hit@10:0.3570	hit@20:0.4108	hit@50:0.4703	ndcg@5:0.1930	ndcg@10:0.2154	ndcg@20:0.2290	ndcg@50:0.2409	
+2025-07-26 11:08:00 INFO     ----------------------------------------------------Epoch 140----------------------------------------------------
+2025-07-26 11:08:00 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:08:00 INFO     Training Time :[10.1 s]	Training Loss = 10.6143
+2025-07-26 11:08:00 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:08:00 INFO     hit@5:0.2896	hit@10:0.3568	hit@20:0.4119	hit@50:0.4702	ndcg@5:0.1926	ndcg@10:0.2145	ndcg@20:0.2284	ndcg@50:0.2400	
+2025-07-26 11:08:00 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:08:10 INFO     ----------------------------------------------------Epoch 141----------------------------------------------------
+2025-07-26 11:08:10 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:08:10 INFO     Training Time :[10.0 s]	Training Loss = 9.6631
+2025-07-26 11:08:11 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:08:11 INFO     hit@5:0.2882	hit@10:0.3574	hit@20:0.4106	hit@50:0.4692	ndcg@5:0.1933	ndcg@10:0.2158	ndcg@20:0.2293	ndcg@50:0.2410	
+2025-07-26 11:08:21 INFO     ----------------------------------------------------Epoch 142----------------------------------------------------
+2025-07-26 11:08:21 INFO     Memory Usage: Total: 31.84 GB	Used: 30.55 GB	Free: 1.3 GB
+2025-07-26 11:08:21 INFO     Training Time :[10.0 s]	Training Loss = 8.7727
+2025-07-26 11:08:21 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:08:21 INFO     hit@5:0.2896	hit@10:0.3569	hit@20:0.4119	hit@50:0.4694	ndcg@5:0.1925	ndcg@10:0.2144	ndcg@20:0.2283	ndcg@50:0.2398	
+2025-07-26 11:08:21 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:08:31 INFO     ----------------------------------------------------Epoch 143----------------------------------------------------
+2025-07-26 11:08:31 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:08:31 INFO     Training Time :[10.1 s]	Training Loss = 9.4427
+2025-07-26 11:08:32 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:08:32 INFO     hit@5:0.2906	hit@10:0.3570	hit@20:0.4115	hit@50:0.4703	ndcg@5:0.1943	ndcg@10:0.2158	ndcg@20:0.2297	ndcg@50:0.2414	
+2025-07-26 11:08:42 INFO     ----------------------------------------------------Epoch 144----------------------------------------------------
+2025-07-26 11:08:42 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:08:42 INFO     Training Time :[10.0 s]	Training Loss = 10.0366
+2025-07-26 11:08:42 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:08:42 INFO     hit@5:0.2899	hit@10:0.3566	hit@20:0.4104	hit@50:0.4707	ndcg@5:0.1948	ndcg@10:0.2164	ndcg@20:0.2301	ndcg@50:0.2421	
+2025-07-26 11:08:52 INFO     ----------------------------------------------------Epoch 145----------------------------------------------------
+2025-07-26 11:08:52 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:08:52 INFO     Training Time :[9.6 s]	Training Loss = 8.9262
+2025-07-26 11:08:52 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:08:52 INFO     hit@5:0.2891	hit@10:0.3573	hit@20:0.4094	hit@50:0.4695	ndcg@5:0.1940	ndcg@10:0.2162	ndcg@20:0.2294	ndcg@50:0.2414	
+2025-07-26 11:08:52 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:09:02 INFO     ----------------------------------------------------Epoch 146----------------------------------------------------
+2025-07-26 11:09:02 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:09:02 INFO     Training Time :[9.7 s]	Training Loss = 9.2191
+2025-07-26 11:09:02 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:09:02 INFO     hit@5:0.2891	hit@10:0.3563	hit@20:0.4110	hit@50:0.4693	ndcg@5:0.1952	ndcg@10:0.2170	ndcg@20:0.2309	ndcg@50:0.2425	
+2025-07-26 11:09:12 INFO     ----------------------------------------------------Epoch 147----------------------------------------------------
+2025-07-26 11:09:12 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:09:12 INFO     Training Time :[9.7 s]	Training Loss = 8.6896
+2025-07-26 11:09:13 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:09:13 INFO     hit@5:0.2892	hit@10:0.3563	hit@20:0.4114	hit@50:0.4711	ndcg@5:0.1953	ndcg@10:0.2171	ndcg@20:0.2310	ndcg@50:0.2429	
+2025-07-26 11:09:23 INFO     ----------------------------------------------------Epoch 148----------------------------------------------------
+2025-07-26 11:09:23 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:09:23 INFO     Training Time :[10.0 s]	Training Loss = 9.2408
+2025-07-26 11:09:23 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:09:23 INFO     hit@5:0.2894	hit@10:0.3570	hit@20:0.4107	hit@50:0.4704	ndcg@5:0.1945	ndcg@10:0.2164	ndcg@20:0.2300	ndcg@50:0.2420	
+2025-07-26 11:09:23 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:09:33 INFO     ----------------------------------------------------Epoch 149----------------------------------------------------
+2025-07-26 11:09:33 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:09:33 INFO     Training Time :[9.7 s]	Training Loss = 9.9309
+2025-07-26 11:09:33 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:09:33 INFO     hit@5:0.2898	hit@10:0.3567	hit@20:0.4115	hit@50:0.4696	ndcg@5:0.1955	ndcg@10:0.2172	ndcg@20:0.2311	ndcg@50:0.2427	
+2025-07-26 11:09:43 INFO     ----------------------------------------------------Epoch 150----------------------------------------------------
+2025-07-26 11:09:43 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:09:43 INFO     Training Time :[9.6 s]	Training Loss = 10.4205
+2025-07-26 11:09:43 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:09:43 INFO     hit@5:0.2901	hit@10:0.3581	hit@20:0.4105	hit@50:0.4704	ndcg@5:0.1951	ndcg@10:0.2170	ndcg@20:0.2304	ndcg@50:0.2423	
+2025-07-26 11:09:43 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:09:52 INFO     ----------------------------------------------------Epoch 151----------------------------------------------------
+2025-07-26 11:09:52 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:09:52 INFO     Training Time :[9.3 s]	Training Loss = 9.3135
+2025-07-26 11:09:53 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:09:53 INFO     hit@5:0.2896	hit@10:0.3568	hit@20:0.4120	hit@50:0.4703	ndcg@5:0.1957	ndcg@10:0.2174	ndcg@20:0.2314	ndcg@50:0.2430	
+2025-07-26 11:10:03 INFO     ----------------------------------------------------Epoch 152----------------------------------------------------
+2025-07-26 11:10:03 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:10:03 INFO     Training Time :[9.6 s]	Training Loss = 9.5986
+2025-07-26 11:10:03 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:10:03 INFO     hit@5:0.2898	hit@10:0.3569	hit@20:0.4118	hit@50:0.4701	ndcg@5:0.1952	ndcg@10:0.2170	ndcg@20:0.2309	ndcg@50:0.2426	
+2025-07-26 11:10:03 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:10:12 INFO     ----------------------------------------------------Epoch 153----------------------------------------------------
+2025-07-26 11:10:12 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:10:12 INFO     Training Time :[9.2 s]	Training Loss = 11.8269
+2025-07-26 11:10:13 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:10:13 INFO     hit@5:0.2890	hit@10:0.3571	hit@20:0.4109	hit@50:0.4700	ndcg@5:0.1945	ndcg@10:0.2166	ndcg@20:0.2302	ndcg@50:0.2420	
+2025-07-26 11:10:13 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:10:22 INFO     ----------------------------------------------------Epoch 154----------------------------------------------------
+2025-07-26 11:10:22 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:10:22 INFO     Training Time :[9.0 s]	Training Loss = 10.3509
+2025-07-26 11:10:22 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:10:22 INFO     hit@5:0.2899	hit@10:0.3568	hit@20:0.4108	hit@50:0.4696	ndcg@5:0.1956	ndcg@10:0.2173	ndcg@20:0.2310	ndcg@50:0.2428	
+2025-07-26 11:10:22 INFO     EarlyStopping Counter: 3 out of 40
+2025-07-26 11:10:31 INFO     ----------------------------------------------------Epoch 155----------------------------------------------------
+2025-07-26 11:10:31 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:10:31 INFO     Training Time :[9.0 s]	Training Loss = 9.3715
+2025-07-26 11:10:31 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:10:31 INFO     hit@5:0.2891	hit@10:0.3565	hit@20:0.4102	hit@50:0.4700	ndcg@5:0.1948	ndcg@10:0.2167	ndcg@20:0.2303	ndcg@50:0.2423	
+2025-07-26 11:10:31 INFO     EarlyStopping Counter: 4 out of 40
+2025-07-26 11:10:41 INFO     ----------------------------------------------------Epoch 156----------------------------------------------------
+2025-07-26 11:10:41 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:10:41 INFO     Training Time :[9.3 s]	Training Loss = 8.9124
+2025-07-26 11:10:41 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:10:41 INFO     hit@5:0.2903	hit@10:0.3563	hit@20:0.4110	hit@50:0.4698	ndcg@5:0.1949	ndcg@10:0.2163	ndcg@20:0.2302	ndcg@50:0.2420	
+2025-07-26 11:10:41 INFO     EarlyStopping Counter: 5 out of 40
+2025-07-26 11:10:51 INFO     ----------------------------------------------------Epoch 157----------------------------------------------------
+2025-07-26 11:10:51 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:10:51 INFO     Training Time :[9.5 s]	Training Loss = 9.4812
+2025-07-26 11:10:51 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:10:51 INFO     hit@5:0.2903	hit@10:0.3556	hit@20:0.4108	hit@50:0.4699	ndcg@5:0.1958	ndcg@10:0.2170	ndcg@20:0.2310	ndcg@50:0.2428	
+2025-07-26 11:10:51 INFO     EarlyStopping Counter: 6 out of 40
+2025-07-26 11:11:01 INFO     ----------------------------------------------------Epoch 158----------------------------------------------------
+2025-07-26 11:11:01 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:11:01 INFO     Training Time :[10.0 s]	Training Loss = 8.8744
+2025-07-26 11:11:02 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:11:02 INFO     hit@5:0.2902	hit@10:0.3558	hit@20:0.4112	hit@50:0.4689	ndcg@5:0.1968	ndcg@10:0.2181	ndcg@20:0.2322	ndcg@50:0.2437	
+2025-07-26 11:11:12 INFO     ----------------------------------------------------Epoch 159----------------------------------------------------
+2025-07-26 11:11:12 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:11:12 INFO     Training Time :[10.1 s]	Training Loss = 10.6097
+2025-07-26 11:11:12 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:11:12 INFO     hit@5:0.2900	hit@10:0.3567	hit@20:0.4110	hit@50:0.4695	ndcg@5:0.1960	ndcg@10:0.2177	ndcg@20:0.2314	ndcg@50:0.2431	
+2025-07-26 11:11:12 INFO     EarlyStopping Counter: 1 out of 40
+2025-07-26 11:11:22 INFO     ----------------------------------------------------Epoch 160----------------------------------------------------
+2025-07-26 11:11:22 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:11:22 INFO     Training Time :[9.5 s]	Training Loss = 11.8075
+2025-07-26 11:11:22 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:11:22 INFO     hit@5:0.2895	hit@10:0.3560	hit@20:0.4107	hit@50:0.4690	ndcg@5:0.1948	ndcg@10:0.2164	ndcg@20:0.2303	ndcg@50:0.2419	
+2025-07-26 11:11:22 INFO     EarlyStopping Counter: 2 out of 40
+2025-07-26 11:11:32 INFO     ----------------------------------------------------Epoch 161----------------------------------------------------
+2025-07-26 11:11:32 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:11:32 INFO     Training Time :[9.7 s]	Training Loss = 10.6230
+2025-07-26 11:11:32 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:11:32 INFO     hit@5:0.2892	hit@10:0.3561	hit@20:0.4112	hit@50:0.4690	ndcg@5:0.1957	ndcg@10:0.2175	ndcg@20:0.2314	ndcg@50:0.2430	
+2025-07-26 11:11:32 INFO     EarlyStopping Counter: 3 out of 40
+2025-07-26 11:11:41 INFO     ----------------------------------------------------Epoch 162----------------------------------------------------
+2025-07-26 11:11:41 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:11:41 INFO     Training Time :[9.1 s]	Training Loss = 9.0840
+2025-07-26 11:11:42 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:11:42 INFO     hit@5:0.2887	hit@10:0.3569	hit@20:0.4108	hit@50:0.4697	ndcg@5:0.1957	ndcg@10:0.2179	ndcg@20:0.2315	ndcg@50:0.2433	
+2025-07-26 11:11:42 INFO     EarlyStopping Counter: 4 out of 40
+2025-07-26 11:11:51 INFO     ----------------------------------------------------Epoch 163----------------------------------------------------
+2025-07-26 11:11:51 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:11:51 INFO     Training Time :[9.5 s]	Training Loss = 9.9442
+2025-07-26 11:11:51 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:11:51 INFO     hit@5:0.2891	hit@10:0.3557	hit@20:0.4098	hit@50:0.4699	ndcg@5:0.1962	ndcg@10:0.2179	ndcg@20:0.2316	ndcg@50:0.2436	
+2025-07-26 11:11:51 INFO     EarlyStopping Counter: 5 out of 40
+2025-07-26 11:12:01 INFO     ----------------------------------------------------Epoch 164----------------------------------------------------
+2025-07-26 11:12:01 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:12:01 INFO     Training Time :[9.4 s]	Training Loss = 11.1518
+2025-07-26 11:12:01 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:12:01 INFO     hit@5:0.2892	hit@10:0.3566	hit@20:0.4097	hit@50:0.4689	ndcg@5:0.1958	ndcg@10:0.2177	ndcg@20:0.2312	ndcg@50:0.2430	
+2025-07-26 11:12:01 INFO     EarlyStopping Counter: 6 out of 40
+2025-07-26 11:12:11 INFO     ----------------------------------------------------Epoch 165----------------------------------------------------
+2025-07-26 11:12:11 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:12:11 INFO     Training Time :[9.3 s]	Training Loss = 10.5764
+2025-07-26 11:12:11 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:12:11 INFO     hit@5:0.2882	hit@10:0.3559	hit@20:0.4108	hit@50:0.4689	ndcg@5:0.1959	ndcg@10:0.2179	ndcg@20:0.2318	ndcg@50:0.2434	
+2025-07-26 11:12:11 INFO     EarlyStopping Counter: 7 out of 40
+2025-07-26 11:12:20 INFO     ----------------------------------------------------Epoch 166----------------------------------------------------
+2025-07-26 11:12:20 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:12:20 INFO     Training Time :[9.5 s]	Training Loss = 10.1211
+2025-07-26 11:12:21 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:12:21 INFO     hit@5:0.2898	hit@10:0.3564	hit@20:0.4096	hit@50:0.4698	ndcg@5:0.1960	ndcg@10:0.2176	ndcg@20:0.2311	ndcg@50:0.2432	
+2025-07-26 11:12:21 INFO     EarlyStopping Counter: 8 out of 40
+2025-07-26 11:12:30 INFO     ----------------------------------------------------Epoch 167----------------------------------------------------
+2025-07-26 11:12:30 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:12:30 INFO     Training Time :[9.3 s]	Training Loss = 10.5286
+2025-07-26 11:12:31 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:12:31 INFO     hit@5:0.2887	hit@10:0.3560	hit@20:0.4104	hit@50:0.4697	ndcg@5:0.1953	ndcg@10:0.2172	ndcg@20:0.2310	ndcg@50:0.2428	
+2025-07-26 11:12:31 INFO     EarlyStopping Counter: 9 out of 40
+2025-07-26 11:12:40 INFO     ----------------------------------------------------Epoch 168----------------------------------------------------
+2025-07-26 11:12:40 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:12:40 INFO     Training Time :[9.5 s]	Training Loss = 12.7513
+2025-07-26 11:12:40 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:12:40 INFO     hit@5:0.2878	hit@10:0.3556	hit@20:0.4085	hit@50:0.4673	ndcg@5:0.1937	ndcg@10:0.2157	ndcg@20:0.2291	ndcg@50:0.2409	
+2025-07-26 11:12:40 INFO     EarlyStopping Counter: 10 out of 40
+2025-07-26 11:12:50 INFO     ----------------------------------------------------Epoch 169----------------------------------------------------
+2025-07-26 11:12:50 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:12:50 INFO     Training Time :[9.2 s]	Training Loss = 13.8091
+2025-07-26 11:12:50 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:12:50 INFO     hit@5:0.2878	hit@10:0.3558	hit@20:0.4096	hit@50:0.4686	ndcg@5:0.1939	ndcg@10:0.2159	ndcg@20:0.2295	ndcg@50:0.2413	
+2025-07-26 11:12:50 INFO     EarlyStopping Counter: 11 out of 40
+2025-07-26 11:12:59 INFO     ----------------------------------------------------Epoch 170----------------------------------------------------
+2025-07-26 11:12:59 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:12:59 INFO     Training Time :[9.0 s]	Training Loss = 12.0222
+2025-07-26 11:13:00 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:13:00 INFO     hit@5:0.2886	hit@10:0.3557	hit@20:0.4088	hit@50:0.4685	ndcg@5:0.1948	ndcg@10:0.2166	ndcg@20:0.2301	ndcg@50:0.2420	
+2025-07-26 11:13:00 INFO     EarlyStopping Counter: 12 out of 40
+2025-07-26 11:13:10 INFO     ----------------------------------------------------Epoch 171----------------------------------------------------
+2025-07-26 11:13:10 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:13:10 INFO     Training Time :[10.1 s]	Training Loss = 13.1255
+2025-07-26 11:13:10 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:13:10 INFO     hit@5:0.2883	hit@10:0.3547	hit@20:0.4085	hit@50:0.4680	ndcg@5:0.1939	ndcg@10:0.2154	ndcg@20:0.2291	ndcg@50:0.2410	
+2025-07-26 11:13:10 INFO     EarlyStopping Counter: 13 out of 40
+2025-07-26 11:13:20 INFO     ----------------------------------------------------Epoch 172----------------------------------------------------
+2025-07-26 11:13:20 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:13:20 INFO     Training Time :[9.6 s]	Training Loss = 13.2100
+2025-07-26 11:13:20 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:13:20 INFO     hit@5:0.2867	hit@10:0.3539	hit@20:0.4090	hit@50:0.4682	ndcg@5:0.1939	ndcg@10:0.2157	ndcg@20:0.2296	ndcg@50:0.2414	
+2025-07-26 11:13:20 INFO     EarlyStopping Counter: 14 out of 40
+2025-07-26 11:13:29 INFO     ----------------------------------------------------Epoch 173----------------------------------------------------
+2025-07-26 11:13:29 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:13:29 INFO     Training Time :[9.5 s]	Training Loss = 14.1213
+2025-07-26 11:13:30 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:13:30 INFO     hit@5:0.2868	hit@10:0.3543	hit@20:0.4083	hit@50:0.4680	ndcg@5:0.1928	ndcg@10:0.2146	ndcg@20:0.2283	ndcg@50:0.2403	
+2025-07-26 11:13:30 INFO     EarlyStopping Counter: 15 out of 40
+2025-07-26 11:13:39 INFO     ----------------------------------------------------Epoch 174----------------------------------------------------
+2025-07-26 11:13:39 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:13:39 INFO     Training Time :[9.5 s]	Training Loss = 14.6282
+2025-07-26 11:13:40 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:13:40 INFO     hit@5:0.2868	hit@10:0.3537	hit@20:0.4095	hit@50:0.4674	ndcg@5:0.1926	ndcg@10:0.2143	ndcg@20:0.2285	ndcg@50:0.2400	
+2025-07-26 11:13:40 INFO     EarlyStopping Counter: 16 out of 40
+2025-07-26 11:13:50 INFO     ----------------------------------------------------Epoch 175----------------------------------------------------
+2025-07-26 11:13:50 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:13:50 INFO     Training Time :[9.7 s]	Training Loss = 13.4727
+2025-07-26 11:13:50 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:13:50 INFO     hit@5:0.2856	hit@10:0.3547	hit@20:0.4093	hit@50:0.4678	ndcg@5:0.1921	ndcg@10:0.2146	ndcg@20:0.2284	ndcg@50:0.2401	
+2025-07-26 11:13:50 INFO     EarlyStopping Counter: 17 out of 40
+2025-07-26 11:13:59 INFO     ----------------------------------------------------Epoch 176----------------------------------------------------
+2025-07-26 11:13:59 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:13:59 INFO     Training Time :[9.5 s]	Training Loss = 12.9669
+2025-07-26 11:14:00 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:14:00 INFO     hit@5:0.2857	hit@10:0.3528	hit@20:0.4088	hit@50:0.4667	ndcg@5:0.1927	ndcg@10:0.2145	ndcg@20:0.2287	ndcg@50:0.2403	
+2025-07-26 11:14:00 INFO     EarlyStopping Counter: 18 out of 40
+2025-07-26 11:14:10 INFO     ----------------------------------------------------Epoch 177----------------------------------------------------
+2025-07-26 11:14:10 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:14:10 INFO     Training Time :[9.8 s]	Training Loss = 15.0560
+2025-07-26 11:14:10 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:14:10 INFO     hit@5:0.2836	hit@10:0.3515	hit@20:0.4069	hit@50:0.4665	ndcg@5:0.1908	ndcg@10:0.2128	ndcg@20:0.2268	ndcg@50:0.2388	
+2025-07-26 11:14:10 INFO     EarlyStopping Counter: 19 out of 40
+2025-07-26 11:14:20 INFO     ----------------------------------------------------Epoch 178----------------------------------------------------
+2025-07-26 11:14:20 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:14:20 INFO     Training Time :[10.1 s]	Training Loss = 14.9336
+2025-07-26 11:14:21 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:14:21 INFO     hit@5:0.2835	hit@10:0.3518	hit@20:0.4068	hit@50:0.4666	ndcg@5:0.1904	ndcg@10:0.2126	ndcg@20:0.2265	ndcg@50:0.2385	
+2025-07-26 11:14:21 INFO     EarlyStopping Counter: 20 out of 40
+2025-07-26 11:14:31 INFO     ----------------------------------------------------Epoch 179----------------------------------------------------
+2025-07-26 11:14:31 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:14:31 INFO     Training Time :[10.0 s]	Training Loss = 14.2593
+2025-07-26 11:14:31 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:14:31 INFO     hit@5:0.2851	hit@10:0.3523	hit@20:0.4082	hit@50:0.4672	ndcg@5:0.1916	ndcg@10:0.2134	ndcg@20:0.2276	ndcg@50:0.2394	
+2025-07-26 11:14:31 INFO     EarlyStopping Counter: 21 out of 40
+2025-07-26 11:14:41 INFO     ----------------------------------------------------Epoch 180----------------------------------------------------
+2025-07-26 11:14:41 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:14:41 INFO     Training Time :[10.0 s]	Training Loss = 12.5026
+2025-07-26 11:14:42 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:14:42 INFO     hit@5:0.2852	hit@10:0.3537	hit@20:0.4088	hit@50:0.4671	ndcg@5:0.1919	ndcg@10:0.2141	ndcg@20:0.2280	ndcg@50:0.2397	
+2025-07-26 11:14:42 INFO     EarlyStopping Counter: 22 out of 40
+2025-07-26 11:14:52 INFO     ----------------------------------------------------Epoch 181----------------------------------------------------
+2025-07-26 11:14:52 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:14:52 INFO     Training Time :[10.0 s]	Training Loss = 11.4121
+2025-07-26 11:14:52 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:14:52 INFO     hit@5:0.2864	hit@10:0.3529	hit@20:0.4079	hit@50:0.4676	ndcg@5:0.1931	ndcg@10:0.2147	ndcg@20:0.2287	ndcg@50:0.2406	
+2025-07-26 11:14:52 INFO     EarlyStopping Counter: 23 out of 40
+2025-07-26 11:15:02 INFO     ----------------------------------------------------Epoch 182----------------------------------------------------
+2025-07-26 11:15:02 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:15:02 INFO     Training Time :[10.0 s]	Training Loss = 12.0862
+2025-07-26 11:15:03 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:15:03 INFO     hit@5:0.2867	hit@10:0.3532	hit@20:0.4079	hit@50:0.4665	ndcg@5:0.1934	ndcg@10:0.2149	ndcg@20:0.2288	ndcg@50:0.2406	
+2025-07-26 11:15:03 INFO     EarlyStopping Counter: 24 out of 40
+2025-07-26 11:15:13 INFO     ----------------------------------------------------Epoch 183----------------------------------------------------
+2025-07-26 11:15:13 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:15:13 INFO     Training Time :[10.0 s]	Training Loss = 13.2821
+2025-07-26 11:15:13 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:15:13 INFO     hit@5:0.2856	hit@10:0.3537	hit@20:0.4074	hit@50:0.4664	ndcg@5:0.1924	ndcg@10:0.2144	ndcg@20:0.2281	ndcg@50:0.2399	
+2025-07-26 11:15:13 INFO     EarlyStopping Counter: 25 out of 40
+2025-07-26 11:15:23 INFO     ----------------------------------------------------Epoch 184----------------------------------------------------
+2025-07-26 11:15:23 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:15:23 INFO     Training Time :[10.1 s]	Training Loss = 11.8130
+2025-07-26 11:15:24 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:15:24 INFO     hit@5:0.2867	hit@10:0.3529	hit@20:0.4081	hit@50:0.4675	ndcg@5:0.1938	ndcg@10:0.2153	ndcg@20:0.2293	ndcg@50:0.2412	
+2025-07-26 11:15:24 INFO     EarlyStopping Counter: 26 out of 40
+2025-07-26 11:15:34 INFO     ----------------------------------------------------Epoch 185----------------------------------------------------
+2025-07-26 11:15:34 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:15:34 INFO     Training Time :[10.1 s]	Training Loss = 11.8535
+2025-07-26 11:15:35 INFO     Evaluation Time:[0.8 s]	  Eval Loss   = **
+2025-07-26 11:15:35 INFO     hit@5:0.2863	hit@10:0.3533	hit@20:0.4080	hit@50:0.4665	ndcg@5:0.1928	ndcg@10:0.2145	ndcg@20:0.2284	ndcg@50:0.2401	
+2025-07-26 11:15:35 INFO     EarlyStopping Counter: 27 out of 40
+2025-07-26 11:15:45 INFO     ----------------------------------------------------Epoch 186----------------------------------------------------
+2025-07-26 11:15:45 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:15:45 INFO     Training Time :[10.0 s]	Training Loss = 12.0137
+2025-07-26 11:15:45 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:15:45 INFO     hit@5:0.2864	hit@10:0.3538	hit@20:0.4078	hit@50:0.4671	ndcg@5:0.1934	ndcg@10:0.2152	ndcg@20:0.2289	ndcg@50:0.2408	
+2025-07-26 11:15:45 INFO     EarlyStopping Counter: 28 out of 40
+2025-07-26 11:15:55 INFO     ----------------------------------------------------Epoch 187----------------------------------------------------
+2025-07-26 11:15:55 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:15:55 INFO     Training Time :[10.1 s]	Training Loss = 13.4718
+2025-07-26 11:15:56 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:15:56 INFO     hit@5:0.2857	hit@10:0.3525	hit@20:0.4074	hit@50:0.4669	ndcg@5:0.1934	ndcg@10:0.2151	ndcg@20:0.2290	ndcg@50:0.2409	
+2025-07-26 11:15:56 INFO     EarlyStopping Counter: 29 out of 40
+2025-07-26 11:16:06 INFO     ----------------------------------------------------Epoch 188----------------------------------------------------
+2025-07-26 11:16:06 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:16:06 INFO     Training Time :[10.0 s]	Training Loss = 14.5170
+2025-07-26 11:16:06 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:16:06 INFO     hit@5:0.2859	hit@10:0.3516	hit@20:0.4073	hit@50:0.4658	ndcg@5:0.1924	ndcg@10:0.2137	ndcg@20:0.2279	ndcg@50:0.2396	
+2025-07-26 11:16:06 INFO     EarlyStopping Counter: 30 out of 40
+2025-07-26 11:16:16 INFO     ----------------------------------------------------Epoch 189----------------------------------------------------
+2025-07-26 11:16:16 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:16:16 INFO     Training Time :[9.9 s]	Training Loss = 14.1834
+2025-07-26 11:16:16 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:16:16 INFO     hit@5:0.2846	hit@10:0.3514	hit@20:0.4066	hit@50:0.4652	ndcg@5:0.1923	ndcg@10:0.2139	ndcg@20:0.2279	ndcg@50:0.2397	
+2025-07-26 11:16:16 INFO     EarlyStopping Counter: 31 out of 40
+2025-07-26 11:16:26 INFO     ----------------------------------------------------Epoch 190----------------------------------------------------
+2025-07-26 11:16:26 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:16:26 INFO     Training Time :[9.9 s]	Training Loss = 13.2730
+2025-07-26 11:16:27 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:16:27 INFO     hit@5:0.2859	hit@10:0.3520	hit@20:0.4068	hit@50:0.4648	ndcg@5:0.1932	ndcg@10:0.2146	ndcg@20:0.2285	ndcg@50:0.2401	
+2025-07-26 11:16:27 INFO     EarlyStopping Counter: 32 out of 40
+2025-07-26 11:16:36 INFO     ----------------------------------------------------Epoch 191----------------------------------------------------
+2025-07-26 11:16:36 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:16:36 INFO     Training Time :[9.3 s]	Training Loss = 12.2293
+2025-07-26 11:16:36 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:16:36 INFO     hit@5:0.2865	hit@10:0.3520	hit@20:0.4076	hit@50:0.4661	ndcg@5:0.1933	ndcg@10:0.2145	ndcg@20:0.2286	ndcg@50:0.2403	
+2025-07-26 11:16:36 INFO     EarlyStopping Counter: 33 out of 40
+2025-07-26 11:16:46 INFO     ----------------------------------------------------Epoch 192----------------------------------------------------
+2025-07-26 11:16:46 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:16:46 INFO     Training Time :[9.7 s]	Training Loss = 12.1595
+2025-07-26 11:16:46 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:16:46 INFO     hit@5:0.2853	hit@10:0.3510	hit@20:0.4069	hit@50:0.4653	ndcg@5:0.1935	ndcg@10:0.2148	ndcg@20:0.2290	ndcg@50:0.2407	
+2025-07-26 11:16:46 INFO     EarlyStopping Counter: 34 out of 40
+2025-07-26 11:16:56 INFO     ----------------------------------------------------Epoch 193----------------------------------------------------
+2025-07-26 11:16:56 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:16:56 INFO     Training Time :[9.4 s]	Training Loss = 12.3634
+2025-07-26 11:16:56 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:16:56 INFO     hit@5:0.2867	hit@10:0.3530	hit@20:0.4074	hit@50:0.4658	ndcg@5:0.1934	ndcg@10:0.2149	ndcg@20:0.2287	ndcg@50:0.2404	
+2025-07-26 11:16:56 INFO     EarlyStopping Counter: 35 out of 40
+2025-07-26 11:17:05 INFO     ----------------------------------------------------Epoch 194----------------------------------------------------
+2025-07-26 11:17:05 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:17:05 INFO     Training Time :[9.3 s]	Training Loss = 12.5509
+2025-07-26 11:17:06 INFO     Evaluation Time:[0.5 s]	  Eval Loss   = **
+2025-07-26 11:17:06 INFO     hit@5:0.2851	hit@10:0.3526	hit@20:0.4072	hit@50:0.4652	ndcg@5:0.1943	ndcg@10:0.2161	ndcg@20:0.2300	ndcg@50:0.2416	
+2025-07-26 11:17:06 INFO     EarlyStopping Counter: 36 out of 40
+2025-07-26 11:17:15 INFO     ----------------------------------------------------Epoch 195----------------------------------------------------
+2025-07-26 11:17:15 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:17:15 INFO     Training Time :[9.4 s]	Training Loss = 12.8557
+2025-07-26 11:17:16 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:17:16 INFO     hit@5:0.2858	hit@10:0.3516	hit@20:0.4064	hit@50:0.4651	ndcg@5:0.1937	ndcg@10:0.2150	ndcg@20:0.2290	ndcg@50:0.2408	
+2025-07-26 11:17:16 INFO     EarlyStopping Counter: 37 out of 40
+2025-07-26 11:17:25 INFO     ----------------------------------------------------Epoch 196----------------------------------------------------
+2025-07-26 11:17:25 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:17:25 INFO     Training Time :[9.3 s]	Training Loss = 13.4321
+2025-07-26 11:17:25 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:17:25 INFO     hit@5:0.2848	hit@10:0.3525	hit@20:0.4079	hit@50:0.4661	ndcg@5:0.1926	ndcg@10:0.2145	ndcg@20:0.2286	ndcg@50:0.2402	
+2025-07-26 11:17:25 INFO     EarlyStopping Counter: 38 out of 40
+2025-07-26 11:17:34 INFO     ----------------------------------------------------Epoch 197----------------------------------------------------
+2025-07-26 11:17:34 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:17:34 INFO     Training Time :[9.0 s]	Training Loss = 13.0280
+2025-07-26 11:17:35 INFO     Evaluation Time:[0.3 s]	  Eval Loss   = **
+2025-07-26 11:17:35 INFO     hit@5:0.2844	hit@10:0.3523	hit@20:0.4074	hit@50:0.4657	ndcg@5:0.1926	ndcg@10:0.2145	ndcg@20:0.2285	ndcg@50:0.2401	
+2025-07-26 11:17:35 INFO     EarlyStopping Counter: 39 out of 40
+2025-07-26 11:17:45 INFO     ----------------------------------------------------Epoch 198----------------------------------------------------
+2025-07-26 11:17:45 INFO     Memory Usage: Total: 31.84 GB	Used: 25.21 GB	Free: 6.63 GB
+2025-07-26 11:17:45 INFO     Training Time :[9.9 s]	Training Loss = 13.1368
+2025-07-26 11:17:45 INFO     Evaluation Time:[0.4 s]	  Eval Loss   = **
+2025-07-26 11:17:45 INFO     hit@5:0.2847	hit@10:0.3523	hit@20:0.4070	hit@50:0.4655	ndcg@5:0.1932	ndcg@10:0.2150	ndcg@20:0.2289	ndcg@50:0.2406	
+2025-07-26 11:17:45 INFO     EarlyStopping Counter: 40 out of 40
+2025-07-26 11:17:45 INFO     ------------------------------------------------Best Evaluation------------------------------------------------
+2025-07-26 11:17:45 INFO     Best Result at Epoch: 158	 Early Stop at Patience: 40
+2025-07-26 11:17:45 INFO     hit@5:0.2902	hit@10:0.3558	hit@20:0.4112	hit@50:0.4689	ndcg@5:0.1968	ndcg@10:0.2181	ndcg@20:0.2322	ndcg@50:0.2437	
+2025-07-26 11:17:46 INFO     -----------------------------------------------------Test Results------------------------------------------------------
+2025-07-26 11:17:46 INFO     hit@5:0.2470	hit@10:0.3075	hit@20:0.3597	hit@50:0.4132	ndcg@5:0.1729	ndcg@10:0.1926	ndcg@20:0.2058	ndcg@50:0.2165	
